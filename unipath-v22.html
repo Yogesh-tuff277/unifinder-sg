@@ -1,0 +1,2237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>UniPath SG — Know Your Odds at NUS, NTU & SMU</title>
+<meta name="description" content="Compare your A Level or IB results with published NUS, NTU and SMU admissions data — all 84 programmes, official IGP references, QS rankings and salary information. For exploration only, not an admission prediction.">
+<meta property="og:title" content="UniPath SG — Know Your Odds at NUS, NTU & SMU">
+<meta property="og:description" content="Compare your Rank Points with published NUS, NTU and SMU admissions data. For course exploration only, not an admission prediction.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#F7F5F0;--surface:#FFFFFF;--s2:#F0EDE6;--s3:#E8E4DC;
+  --bdr:#DDD9D1;--bdr2:#C8C2B8;
+  --ink:#1C1915;--ink2:#5A5550;--ink3:#9A9590;
+  --teal:#00A896;--teal2:#008F80;--teal-a:rgba(0,168,150,.12);
+  --amber:#D97706;--amb-a:rgba(217,119,6,.12);
+  --red:#DC2626;--red-a:rgba(220,38,38,.1);
+  --green:#16A34A;--grn-a:rgba(22,163,74,.1);
+  --c-comp:#1D4ED8;--c-comp-a:rgba(29,78,216,.1);
+  --c-eng:#D97706;--c-eng-a:rgba(217,119,6,.1);
+  --c-biz:#16A34A;--c-biz-a:rgba(22,163,74,.1);
+  --c-law:#7C3AED;--c-law-a:rgba(124,58,237,.1);
+  --c-med:#DC2626;--c-med-a:rgba(220,38,38,.1);
+  --c-sci:#0891B2;--c-sci-a:rgba(8,145,178,.1);
+  --c-arts:#C026D3;--c-arts-a:rgba(192,38,211,.1);
+  --c-soc:#059669;--c-soc-a:rgba(5,150,105,.1);
+  --r:8px;--r-lg:16px;--r-xl:22px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;font-size:15px;line-height:1.6;overflow-x:hidden}
+
+.hero{background:linear-gradient(135deg,#0B1628 0%,#0F2240 60%,#0B2030 100%);padding:3.5rem 1.5rem 2.75rem;position:relative;overflow:hidden;text-align:center}
+.hero::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(0,168,150,.18),transparent 60%);pointer-events:none}
+.hero-inner{max-width:600px;margin:0 auto;position:relative;z-index:1}
+.hero h1{font-family:'Fraunces',serif;font-size:clamp(2rem,5.5vw,3.2rem);font-weight:700;color:#fff;line-height:1.12;letter-spacing:-.025em;margin-bottom:.85rem}
+.hero h1 em{font-style:italic;color:var(--teal)}
+.hero-sub{font-size:15.5px;color:rgba(255,255,255,.6);margin-bottom:1.75rem;line-height:1.6}
+.hero-cta-primary{font-family:'Inter',sans-serif;font-size:15px;font-weight:600;padding:14px 32px;border-radius:26px;border:none;background:var(--teal);color:#fff;cursor:pointer;transition:all .2s;box-shadow:0 4px 20px rgba(0,168,150,.35);position:relative;overflow:hidden}
+.hero-cta-primary::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.15),transparent)}
+.hero-cta-primary:hover{transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,168,150,.45)}
+.trust-line{margin-top:1.5rem;font-size:12px;color:rgba(255,255,255,.55);font-family:'JetBrains Mono',monospace;letter-spacing:.02em}
+
+.mode-row-inline{display:flex;gap:6px;justify-content:center;margin-bottom:1.25rem;flex-wrap:wrap}
+.plan-field-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.plan-field-btn{text-align:left;padding:12px 14px;border:1px solid var(--bdr);border-radius:var(--r-lg);background:var(--bg);cursor:pointer;transition:all .15s;font-family:'Inter',sans-serif}
+.plan-field-btn:hover{border-color:var(--teal)}
+.plan-field-btn.act{background:var(--teal-a);border-color:var(--teal)}
+.plan-field-name{font-size:13.5px;font-weight:600;color:var(--ink)}
+.plan-field-sub{font-size:11px;color:var(--ink3);margin-top:2px}
+.plan-subj-row{display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--s2);border-radius:var(--r);margin-bottom:6px}
+.plan-subj-must{background:var(--red-a);color:var(--red);font-size:10px;font-weight:700;padding:2px 8px;border-radius:10px;font-family:'JetBrains Mono',monospace}
+.plan-subj-rec{background:var(--amb-a);color:var(--amber);font-size:10px;font-weight:700;padding:2px 8px;border-radius:10px;font-family:'JetBrains Mono',monospace}
+.plan-subj-name{font-size:13.5px;color:var(--ink);font-weight:500;flex:1}
+.plan-course-count{font-size:12px;color:var(--ink2);margin-top:.75rem;padding-top:.75rem;border-top:1px solid var(--bdr)}
+.mode-btn{font-size:13px;font-weight:500;padding:8px 18px;border-radius:20px;border:1px solid var(--bdr2);background:#fff;color:var(--ink2);cursor:pointer;transition:all .2s}
+.mode-btn:hover{border-color:var(--teal);color:var(--teal)}
+.mode-btn.act{background:var(--ink);border-color:var(--ink);color:#fff}
+
+/* MOBILE STICKY CTA */
+.mobile-sticky-cta{display:none;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--bdr);padding:10px 16px;z-index:85;box-shadow:0 -4px 16px rgba(0,0,0,.08)}
+.mobile-sticky-cta.show{display:block}
+.mobile-sticky-cta button{width:100%;padding:12px;font-family:'Inter',sans-serif;font-size:14px;font-weight:600;color:#fff;background:var(--teal);border:none;border-radius:24px;cursor:pointer}
+@media(min-width:601px){.mobile-sticky-cta{display:none!important}}
+
+.page{max-width:860px;margin:0 auto;padding:2rem 1.25rem 5rem}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+
+.card{background:#fff;border:1px solid var(--bdr);border-radius:var(--r-xl);padding:1.4rem;margin-bottom:.875rem}
+.card:hover{box-shadow:0 2px 16px rgba(28,25,21,.05)}
+.clbl{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin-bottom:.9rem;display:flex;align-items:center;gap:8px}
+.clbl::after{content:'';flex:1;height:1px;background:var(--bdr)}
+
+.srow{display:grid;grid-template-columns:1fr 72px 96px 36px;gap:7px;align-items:center;margin-bottom:6px}
+.ibrow{display:grid;grid-template-columns:1fr 60px 80px 36px;gap:7px;align-items:center;margin-bottom:6px}
+input[type=text],select{font-family:'Inter',sans-serif;font-size:13.5px;padding:7.5px 10px;border:1px solid var(--bdr);border-radius:var(--r);background:var(--bg);color:var(--ink);width:100%;transition:border-color .15s,box-shadow .15s}
+select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%239A9590' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 9px center;background-color:var(--bg);padding-right:26px}
+input[type=text]{background-image:none;padding-right:10px}
+input:focus,select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px var(--teal-a);background:#fff}
+.lvlbadge{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--ink3);text-align:center;letter-spacing:.06em}
+.delbtn{width:36px;height:36px;border:1px solid var(--bdr);border-radius:var(--r);background:none;color:var(--ink3);cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .15s}
+.delbtn:hover{border-color:var(--red);color:var(--red);background:var(--red-a)}
+.addbtn{width:100%;padding:7px;font-size:12.5px;color:var(--ink3);border:1.5px dashed var(--bdr2);border-radius:var(--r);background:none;cursor:pointer;margin-top:3px;transition:all .15s;font-family:'Inter',sans-serif}
+.addbtn:hover{background:var(--s2);color:var(--ink2)}
+.olbl{display:block;font-size:12px;font-weight:500;color:var(--ink2);margin-bottom:4px}
+.infonote{font-size:12px;color:var(--ink2);background:var(--s2);border-radius:var(--r);padding:9px 12px;margin-top:.75rem;border-left:3px solid var(--bdr2);line-height:1.6}
+.err{font-size:13px;color:var(--red);background:var(--red-a);border:1px solid rgba(220,38,38,.2);padding:9px 13px;border-radius:var(--r);margin-bottom:.875rem;display:none}
+
+.calcbtn{width:100%;padding:13px;font-family:'Inter',sans-serif;font-size:15px;font-weight:600;color:#fff;background:var(--teal);border:none;border-radius:var(--r-lg);cursor:pointer;transition:all .2s;position:relative;overflow:hidden}
+.calcbtn::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.12),transparent);pointer-events:none}
+.calcbtn:hover{background:var(--teal2);transform:translateY(-1px);box-shadow:0 8px 24px rgba(0,168,150,.3)}
+.calcbtn:active{transform:translateY(0)}
+
+.results{display:none}
+.scohero{background:linear-gradient(135deg,#0B1628,#0F2240);border-radius:var(--r-xl);padding:1.75rem;margin:1.5rem 0 1rem;position:relative;overflow:hidden}
+.scohero::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 80% 50%,rgba(0,168,150,.18),transparent 55%);pointer-events:none}
+.sco-inner{position:relative;z-index:1}
+.sco-top{display:grid;grid-template-columns:auto 1fr;gap:1.5rem;align-items:start;margin-bottom:1.25rem}
+.sco-num{font-family:'Fraunces',serif;font-size:clamp(3rem,9vw,5.5rem);font-weight:700;color:var(--teal);line-height:1;letter-spacing:-.03em}
+.sco-num sup{font-size:38%;vertical-align:super;color:rgba(0,168,150,.5)}
+.sco-label{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(0,168,150,.7);margin-bottom:3px}
+.sco-meta{font-size:12px;color:rgba(255,255,255,.4)}
+.match-summary-banner{margin-top:14px;font-size:13px;color:var(--ink);font-weight:500;background:var(--s2);border:1px solid var(--bdr2);border-radius:12px;padding:9px 14px;display:inline-block;line-height:1.5}
+.sco-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.sco-stat{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:var(--r);padding:10px 12px}
+.ss-l{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:3px}
+.ss-v{font-family:'Fraunces',serif;font-size:1.3rem;font-weight:600;color:#fff;line-height:1.1}
+.ss-s{font-size:10px;color:rgba(255,255,255,.25);margin-top:1px}
+
+.bktog{font-size:12px;color:var(--ink3);border:none;background:none;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:2px;font-family:'Inter',sans-serif;margin-bottom:.75rem;display:block;transition:color .15s}
+.bktog:hover{color:var(--ink2)}
+.bkarea{display:none;background:#fff;border:1px solid var(--bdr);border-radius:var(--r-lg);padding:1rem;margin-bottom:1rem}
+.bktable{width:100%;font-size:12px;border-collapse:collapse}
+.bktable td{padding:4.5px 6px;color:var(--ink2);border-bottom:1px solid var(--bdr)}
+.bktable td:last-child{text-align:right;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink)}
+
+.cat-legend{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:.9rem}
+.cat-chip{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:500;padding:3px 10px;border-radius:20px;cursor:pointer;transition:all .15s;border:1px solid transparent}
+.cat-chip .dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+
+/* QUICK FILTER + REFINE DISCLOSURE */
+.quick-filter-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:.75rem;flex-wrap:wrap}
+.quick-actions{display:flex;gap:6px;flex-shrink:0}
+.refine-toggle{font-size:12px;font-weight:500;padding:5px 13px;border-radius:20px;border:1px solid var(--bdr2);background:#fff;color:var(--ink2);cursor:pointer;white-space:nowrap;transition:all .15s;font-family:'Inter',sans-serif}
+.refine-toggle:hover{border-color:var(--teal);color:var(--teal)}
+.sort-row{margin-bottom:.9rem}
+.sort-row select{width:100%;font-family:'Inter',sans-serif;font-size:13px;padding:8px 10px;border:1px solid var(--bdr);border-radius:var(--r);background:#fff;color:var(--ink)}
+.refine-panel{display:none;background:var(--s2);border-radius:var(--r-lg);padding:14px;margin-bottom:1rem}
+.refine-panel.open{display:block}
+
+/* SEARCH */
+.search-wrap{position:relative;margin-bottom:.9rem}
+.search-icon{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--ink3);font-size:14px;pointer-events:none}
+.search-input{width:100%;padding:9px 14px 9px 34px;font-family:'Inter',sans-serif;font-size:13.5px;border:1px solid var(--bdr);border-radius:20px;background:var(--bg);color:var(--ink);transition:border-color .15s,box-shadow .15s}
+.search-input:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px var(--teal-a);background:#fff}
+.search-clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:22px;height:22px;border:none;background:var(--s2);border-radius:50%;color:var(--ink3);cursor:pointer;font-size:13px;display:none;align-items:center;justify-content:center}
+.search-clear.show{display:flex}
+.search-count{font-size:11px;color:var(--ink3);margin-top:5px;padding-left:4px}
+
+/* COMPARE MODE */
+.compare-toggle-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:.9rem;gap:8px}
+.compare-toggle{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:500;padding:5px 13px;border-radius:20px;border:1px solid var(--bdr2);background:#fff;color:var(--ink2);cursor:pointer;transition:all .15s}
+.compare-toggle-big{display:flex;align-items:center;gap:12px;width:100%;padding:14px 16px;border-radius:var(--r-lg);border:1.5px solid var(--teal);background:var(--teal-a);cursor:pointer;transition:all .15s;margin-bottom:1rem;text-align:left}
+.compare-toggle-big:hover{background:rgba(0,168,150,.18)}
+.compare-toggle-big.act{background:var(--teal);border-color:var(--teal)}
+.compare-toggle-big.act .compare-toggle-label,.compare-toggle-big.act .compare-toggle-desc{color:#fff}
+.compare-toggle-icon{font-size:22px;color:var(--teal);flex-shrink:0}
+.compare-toggle-big.act .compare-toggle-icon{color:#fff}
+.compare-toggle-text{display:flex;flex-direction:column;gap:2px}
+.compare-toggle-label{font-size:14.5px;font-weight:600;color:var(--ink)}
+.compare-toggle-desc{font-size:12px;color:var(--ink2);line-height:1.4}
+.compare-toggle:hover{border-color:var(--teal);color:var(--teal)}
+.compare-toggle.act{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ccard-check{width:20px;height:20px;border:2px solid var(--bdr2);border-radius:6px;flex-shrink:0;display:none;align-items:center;justify-content:center;transition:all .15s;background:#fff}
+.ccard.cmp-mode .ccard-check{display:flex}
+.ccard-check.checked{background:var(--teal);border-color:var(--teal);color:#fff;font-size:12px}
+.ccard.cmp-mode{cursor:pointer}
+.ccard.selected-cmp{border-color:var(--teal);background:var(--teal-a)}
+.cmp-bar{position:fixed;bottom:0;left:0;right:0;background:var(--ink);padding:12px 16px;display:none;align-items:center;gap:10px;z-index:90;box-shadow:0 -4px 20px rgba(0,0,0,.15)}
+.cmp-bar.show{display:flex}
+.cmp-bar-text{color:#fff;font-size:13px;flex:1}
+.cmp-bar-text strong{color:var(--teal)}
+.cmp-bar-btn{padding:8px 16px;border-radius:20px;border:none;font-size:12.5px;font-weight:600;cursor:pointer;font-family:'Inter',sans-serif}
+.cmp-bar-btn.primary{background:var(--teal);color:#fff}
+.cmp-bar-btn.secondary{background:rgba(255,255,255,.1);color:rgba(255,255,255,.7)}
+
+/* COMPARE TABLE (in drawer) */
+.cmp-table-wrap{overflow-x:auto;margin-top:.5rem}
+.cmp-table{width:100%;border-collapse:collapse;font-size:12.5px;min-width:480px}
+.cmp-table th{text-align:left;padding:8px 10px;font-size:10px;font-family:'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--ink3);border-bottom:2px solid var(--bdr);white-space:nowrap}
+.cmp-table td{padding:9px 10px;border-bottom:1px solid var(--bdr);color:var(--ink2);vertical-align:top}
+.cmp-table tr:last-child td{border-bottom:none}
+.cmp-table .cmp-label{font-weight:600;color:var(--ink3);font-size:10px;font-family:'JetBrains Mono',monospace;text-transform:uppercase;white-space:nowrap}
+.cmp-table .cmp-name{font-weight:600;color:var(--ink);font-size:13px}
+.cmp-remove{width:20px;height:20px;border:none;background:var(--s2);border-radius:50%;color:var(--ink3);cursor:pointer;font-size:12px;margin-left:4px}
+
+/* SUBJECT MISMATCH WARNING */
+.mismatch-warn{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:600;background:var(--red-a);color:var(--red);border-radius:9px;padding:1px 7px;white-space:nowrap}
+.match-good{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:600;background:var(--grn-a);color:var(--green);border-radius:9px;padding:1px 7px;white-space:nowrap}
+
+/* STICKY RP MINI-BAR */
+.sticky-rp{position:fixed;top:0;left:0;right:0;background:rgba(11,22,40,.97);backdrop-filter:blur(8px);padding:10px 16px;display:none;align-items:center;justify-content:space-between;z-index:80;transform:translateY(-100%);transition:transform .25s;box-shadow:0 2px 12px rgba(0,0,0,.15)}
+.sticky-rp.show{transform:translateY(0)}
+.sticky-rp-left{display:flex;align-items:center;gap:10px}
+.sticky-rp-num{font-family:'Fraunces',serif;font-size:1.3rem;font-weight:700;color:var(--teal)}
+.sticky-rp-lbl{font-size:11px;color:rgba(255,255,255,.5)}
+.sticky-rp-top{background:rgba(255,255,255,.08);border:none;color:#fff;font-size:11px;padding:5px 12px;border-radius:20px;cursor:pointer;font-family:'Inter',sans-serif}
+
+/* METHODOLOGY LINK */
+.methodology-link{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;color:var(--teal);text-decoration:none;font-weight:500;margin-top:6px}
+.methodology-link:hover{text-decoration:underline}
+
+/* MISMATCH BANNER IN DRAWER */
+.prereq-banner{display:flex;align-items:flex-start;gap:8px;font-size:12.5px;padding:10px 12px;border-radius:var(--r);margin-top:.6rem}
+.prereq-banner.warn{background:var(--red-a);color:#991B1B}
+.prereq-banner.ok{background:var(--grn-a);color:#166534}
+
+/* FAQ */
+.faq-item{border-bottom:1px solid var(--bdr)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:14px 2px;font-family:'Inter',sans-serif;font-size:13.5px;font-weight:500;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.faq-q:hover{color:var(--teal)}
+.faq-icon{transition:transform .2s;color:var(--ink3);flex-shrink:0;font-size:13px}
+.faq-icon.open{transform:rotate(45deg)}
+.faq-a{display:none;font-size:13px;color:var(--ink2);line-height:1.7;padding:0 2px 14px}
+.faq-a.open{display:block}
+
+/* CTA HELPER */
+.cta-meta{display:flex;align-items:center;justify-content:center;gap:6px;font-size:12px;color:var(--ink3);margin-top:9px}
+.required-tag{font-size:9.5px;font-weight:600;color:var(--red);background:var(--red-a);padding:1px 6px;border-radius:8px;margin-left:6px;text-transform:uppercase;letter-spacing:.03em}
+.optional-tag{font-size:9.5px;font-weight:600;color:var(--ink3);background:var(--s2);padding:1px 6px;border-radius:8px;margin-left:6px;text-transform:uppercase;letter-spacing:.03em}
+
+/* PROOF STRIP IN HERO */
+.proof-strip{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.5rem}
+.proof-pill{display:flex;align-items:center;gap:6px;font-size:11.5px;color:rgba(255,255,255,.75);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:5px 12px}
+.proof-pill b{color:var(--teal);font-weight:600}
+
+/* INTERVIEW / PORTFOLIO BADGES */
+.req-badge{display:inline-flex;align-items:center;gap:3px;font-size:9.5px;font-weight:600;padding:1px 7px;border-radius:9px;white-space:nowrap;font-family:'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.03em}
+.req-interview{background:var(--pur-a,rgba(124,58,237,.1));color:#7C3AED}
+.req-portfolio{background:rgba(192,38,211,.1);color:#C026D3}
+.req-100{background:var(--grn-a);color:var(--green)}
+
+/* WHAT-IF SLIDER */
+.whatif-card{margin-top:1rem}
+.whatif-row{display:grid;grid-template-columns:1fr 40px;gap:10px;align-items:center;margin-bottom:12px}
+.whatif-row:last-child{margin-bottom:0}
+.whatif-label{font-size:12.5px;color:var(--ink2);margin-bottom:4px;display:flex;justify-content:space-between}
+.whatif-label b{color:var(--ink);font-weight:600}
+.whatif-slider{-webkit-appearance:none;appearance:none;width:100%;height:5px;border-radius:3px;background:var(--bdr);outline:none}
+.whatif-slider::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:18px;height:18px;border-radius:50%;background:var(--teal);cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.whatif-slider::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--teal);cursor:pointer;border:none;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.whatif-grade-tag{text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:var(--teal);background:var(--teal-a);border-radius:6px;padding:4px 0}
+.whatif-result{background:var(--s2);border-radius:var(--r-lg);padding:14px 16px;margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.whatif-result-num{font-family:'Fraunces',serif;font-size:1.8rem;font-weight:700;color:var(--ink)}
+.whatif-result-delta{font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;padding:3px 10px;border-radius:20px}
+.whatif-delta-up{background:var(--grn-a);color:var(--green)}
+.whatif-delta-down{background:var(--red-a);color:var(--red)}
+.whatif-delta-same{background:var(--s3);color:var(--ink3)}
+.whatif-reset{font-size:11.5px;color:var(--ink3);background:none;border:none;text-decoration:underline;cursor:pointer;margin-top:8px;font-family:'Inter',sans-serif}
+.whatif-toggle{width:100%;text-align:left;background:#fff;border:1px solid var(--bdr);border-radius:var(--r-lg);padding:12px 16px;cursor:pointer;font-family:'Inter',sans-serif;font-size:13.5px;font-weight:500;color:var(--ink);display:flex;justify-content:space-between;align-items:center;margin-bottom:.875rem}
+.whatif-toggle:hover{border-color:var(--teal)}
+.whatif-toggle-icon{transition:transform .2s;color:var(--ink3)}
+.whatif-toggle-icon.open{transform:rotate(180deg)}
+.whatif-panel{display:none}
+.whatif-panel.open{display:block}
+
+.filterbar{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:1rem;align-items:center}
+.fbtn{font-size:12px;font-weight:500;padding:5px 13px;border:1px solid var(--bdr2);border-radius:20px;background:#fff;color:var(--ink2);cursor:pointer;transition:all .15s;white-space:nowrap;font-family:'Inter',sans-serif}
+.fbtn:hover{border-color:var(--teal);color:var(--teal)}
+.fbtn.act{background:var(--ink);color:#fff;border-color:var(--ink)}
+.fsep{width:1px;height:16px;background:var(--bdr);margin:0 2px}
+
+.legend{display:flex;gap:12px;margin-bottom:.9rem;flex-wrap:wrap}
+.legend-i{display:flex;align-items:center;gap:5px;font-size:11.5px;color:var(--ink2)}
+
+.uniblock{margin-bottom:2rem}
+.unihdr{display:flex;align-items:center;gap:10px;padding-bottom:10px;margin-bottom:10px;border-bottom:1.5px solid var(--bdr)}
+.unilogo{width:36px;height:36px;border-radius:var(--r);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-size:13px;font-weight:700;flex-shrink:0}
+.uniname{font-size:15px;font-weight:600;color:var(--ink)}
+.unisub{font-size:10.5px;color:var(--ink3);font-family:'JetBrains Mono',monospace;margin-top:1px}
+.unitag{font-size:10.5px;font-weight:500;padding:2px 9px;border-radius:20px;background:var(--s2);color:var(--ink2)}
+
+.cgrid{display:grid;gap:4px}
+.ccard{display:grid;grid-template-columns:auto auto 1fr auto auto;align-items:center;gap:10px;padding:10px 13px;background:#fff;border:1px solid var(--bdr);border-radius:var(--r-lg);cursor:pointer;transition:all .18s}
+.ccard:hover{border-color:var(--teal);box-shadow:0 2px 14px rgba(0,168,150,.1);transform:translateY(-1px)}
+.ccat-dot{width:10px;height:10px;border-radius:3px;flex-shrink:0}
+.ccard-mid{min-width:0}
+.cname{font-size:13.5px;font-weight:500;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cmeta{display:flex;align-items:center;gap:7px;margin-top:2px;flex-wrap:wrap}
+.cigp{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--ink3)}
+.cqs{display:inline-flex;align-items:center;gap:3px;background:var(--amb-a);border:1px solid rgba(217,119,6,.22);border-radius:9px;padding:1px 7px;font-size:10px;font-weight:600;color:var(--amber);font-family:'JetBrains Mono',monospace;white-space:nowrap}
+.cqs.top5{background:rgba(217,119,6,.22)}
+.cnote{font-size:10px;color:var(--ink3)}
+.pill{font-size:10.5px;font-weight:600;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.chevron{font-size:11px;color:var(--ink3);flex-shrink:0;transition:color .15s}
+.ccard-verdict{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.pill-gate-note{font-size:9px;font-weight:600;color:var(--amber);white-space:nowrap;font-family:'JetBrains Mono',monospace}
+.ccard:hover .chevron{color:var(--teal)}
+
+.overlay{position:fixed;inset:0;background:rgba(11,22,40,.55);backdrop-filter:blur(5px);z-index:100;opacity:0;pointer-events:none;transition:opacity .25s}
+.overlay.open{opacity:1;pointer-events:all}
+.drawer{position:fixed;bottom:0;left:0;right:0;max-height:90vh;background:#fff;border-radius:24px 24px 0 0;z-index:101;transform:translateY(100%);transition:transform .32s cubic-bezier(.23,1,.32,1);overflow-y:auto;overscroll-behavior:contain}
+.drawer.open{transform:translateY(0)}
+.dhandle{width:36px;height:4px;background:var(--bdr2);border-radius:2px;margin:13px auto 0}
+.dinner{padding:1.5rem 1.5rem 2.5rem;position:relative}
+.dclose{position:absolute;top:1.25rem;right:1.25rem;width:40px;height:40px;border:1px solid var(--bdr);border-radius:50%;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:18px;color:var(--ink3);transition:all .15s}
+.dclose:hover{background:var(--s2);color:var(--ink)}
+.dtop{display:grid;grid-template-columns:1fr auto;align-items:start;gap:1.25rem;margin-bottom:1.1rem}
+.dcat{font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;font-family:'JetBrains Mono',monospace;margin-bottom:4px}
+.dtitle{font-family:'Fraunces',serif;font-size:1.8rem;font-weight:700;color:var(--ink);letter-spacing:-.02em;line-height:1.1;margin-bottom:.5rem}
+.duni-tag{font-size:11px;font-weight:500;padding:3px 10px;border-radius:20px;display:inline-block}
+.dqs-box{text-align:center;background:var(--ink);border-radius:var(--r-lg);padding:12px 14px;min-width:110px;max-width:130px}
+.dqs-l{font-family:'JetBrains Mono',monospace;font-size:9px;color:rgba(255,255,255,.35);letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+.dqs-v{font-family:'Fraunces',serif;font-size:2rem;font-weight:700;color:var(--teal);line-height:1}
+.dqs-s{font-size:9.5px;color:rgba(255,255,255,.3);margin-top:2px}
+.dpills{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1rem}
+.dpill{font-size:11.5px;padding:3px 10px;border-radius:20px;background:var(--s2);color:var(--ink2);font-weight:500}
+.dsec{margin-bottom:1.1rem}
+.dstitle{font-size:10.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--ink3);font-family:'JetBrains Mono',monospace;margin-bottom:.5rem;padding-bottom:.4rem;border-bottom:1px solid var(--bdr);display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.verified-tag{font-size:9.5px;font-weight:600;color:var(--green);text-transform:none;letter-spacing:0;background:var(--grn-a);padding:2px 8px;border-radius:10px;white-space:nowrap}
+.dsec p{font-size:13.5px;color:var(--ink2);line-height:1.68}
+.qs-trend-wrap{background:var(--s2);border-radius:var(--r-lg);padding:14px 16px}
+.qs-trend-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.qs-trend-title{font-size:12px;font-weight:600;color:var(--ink)}
+.qs-trend-delta{font-size:11px;font-weight:600;font-family:'JetBrains Mono',monospace}
+.qs-trend-current{font-size:11.5px;color:var(--ink2);margin-bottom:8px}
+.qs-trend-current strong{color:var(--ink);font-family:'JetBrains Mono',monospace}
+.qs-trend-svg{width:100%;height:auto;display:block}
+.qs-trend-note{font-size:10.5px;color:var(--ink3);margin-top:8px;line-height:1.5}
+.igp-band{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:.4rem}
+.igp-box{background:var(--s2);border-radius:var(--r);padding:10px 12px}
+.igp-box .il{font-size:10px;color:var(--ink3);font-family:'JetBrains Mono',monospace;margin-bottom:2px}
+.igp-box .iv{font-family:'Fraunces',serif;font-size:1.25rem;font-weight:600;color:var(--ink)}
+.igp-box .is{font-size:10px;color:var(--ink3);margin-top:1px}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:.4rem}
+.statbox{background:var(--s2);border-radius:var(--r);padding:9px 11px}
+.statbox .sl{font-size:10px;color:var(--ink3);font-family:'JetBrains Mono',monospace;margin-bottom:2px}
+.statbox .sv{font-family:'Fraunces',serif;font-size:1.05rem;font-weight:600;color:var(--ink);line-height:1.2}
+.employer-list{display:grid;gap:5px;margin-top:.4rem}
+.employer-item{background:var(--s2);border-radius:var(--r);padding:8px 11px;font-size:12.5px;color:var(--ink)}
+.employer-item strong{color:var(--ink);font-weight:600}
+.employer-item span{color:var(--ink2)}
+.careers-list{display:flex;flex-direction:column;gap:4px;margin-top:.4rem}
+.career-i{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink2)}
+.career-i::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--teal);flex-shrink:0}
+
+/* ACADEMIC REFERENCE POSITION — neutral, colour is not used to imply admission likelihood */
+.fit-banner{border-radius:var(--r-lg);padding:12px 15px;margin-bottom:.6rem;border:1px solid}
+.fit-status{font-size:15px;font-weight:700;margin-bottom:2px;color:var(--ink)}
+.fit-sub{font-size:12px;color:var(--ink2);font-family:'JetBrains Mono',monospace}
+.disclaimer-inline{font-size:11px;color:var(--ink3);line-height:1.5;margin-bottom:1.1rem;padding:0 2px}
+.persistent-disclaimer{font-size:11.5px;color:var(--ink2);background:var(--s2);border:1px solid var(--bdr2);border-radius:var(--r);padding:10px 14px;margin:1rem 0;line-height:1.6}
+
+/* PER-COURSE REFERENCE BAR — plots score against two published points only, no interpolated estimate */
+.course-pct-wrap{background:var(--s2);border-radius:var(--r-lg);padding:14px 16px;margin-bottom:1.1rem}
+.course-pct-top{margin-bottom:10px}
+.course-pct-lbl{font-size:11.5px;font-weight:600;color:var(--ink2)}
+.course-pct-track{height:6px;background:var(--bdr);border-radius:3px;position:relative;margin-bottom:8px}
+.course-pct-marker{position:absolute;top:50%;transform:translate(-50%,-50%);width:14px;height:14px;background:var(--ink);border:2px solid #fff;border-radius:50%;box-shadow:0 0 0 2px var(--ink2),0 2px 6px rgba(0,0,0,.2);transition:left .6s cubic-bezier(.23,1,.32,1)}
+.course-pct-ends{display:flex;justify-content:space-between;font-size:10.5px;color:var(--ink3);font-family:'JetBrains Mono',monospace}
+.course-pct-note{font-size:10.5px;color:var(--ink3);margin-top:10px;line-height:1.5}
+
+/* NEUTRAL POSITION PILLS — no colour-coded probability implication; monochrome with icon/text distinction */
+.pill-neutral{font-size:10.5px;font-weight:700;padding:3px 10px;border-radius:20px;white-space:nowrap;border:1px solid}
+.prereq-unconfirmed{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:600;background:var(--s2);color:var(--ink3);border-radius:9px;padding:1px 7px;white-space:nowrap;border:1px dashed var(--bdr2)}
+
+/* SIMILAR COURSES */
+.similar-list{display:flex;flex-direction:column;gap:5px;margin-top:.4rem}
+.similar-item{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;padding:9px 11px;background:var(--s2);border-radius:var(--r);cursor:pointer;transition:background .15s}
+.similar-item:hover{background:var(--bdr)}
+.similar-uni{font-size:10px;font-weight:700;font-family:'JetBrains Mono',monospace;color:var(--ink3)}
+.similar-name{font-size:13px;color:var(--ink);font-weight:500}
+.similar-rp{font-size:11px;color:var(--ink3);font-family:'JetBrains Mono',monospace}
+
+/* OFFICIAL LINK */
+.official-link{display:block;text-align:center;font-size:12.5px;font-weight:500;color:var(--teal);text-decoration:none;padding:12px;margin-top:.5rem;border:1px solid var(--bdr);border-radius:var(--r-lg);transition:all .15s}
+.official-link:hover{background:var(--teal-a);border-color:var(--teal)}
+.report-error-link{display:block;width:100%;text-align:center;font-size:11.5px;color:var(--ink3);background:none;border:none;cursor:pointer;padding:10px;margin-top:6px;text-decoration:underline;text-underline-offset:2px;font-family:'Inter',sans-serif}
+.report-error-link:hover{color:var(--ink2)}
+.feedback-link{display:block;text-align:center;font-size:12px;font-weight:600;color:var(--teal);text-decoration:none;padding:10px;margin-top:10px;border:1px dashed var(--teal);border-radius:var(--r-lg);transition:all .15s}
+.feedback-link:hover{background:var(--teal-a)}
+
+.disclaimer{font-size:11px;color:var(--ink3);text-align:center;padding:1.5rem 0 .5rem;line-height:2}
+.disclaimer a{color:var(--teal);text-decoration:none}
+.disclaimer a:hover{text-decoration:underline}
+.sfooter{text-align:center;padding:1.5rem;background:var(--ink);font-size:11px;color:rgba(255,255,255,.3)}
+.footer-link{color:rgba(255,255,255,.55);text-decoration:none;font-size:12px;margin:0 4px}
+.footer-link:hover{color:#fff;text-decoration:underline}
+
+.hidden{display:none!important}
+
+@media(max-width:600px){
+  .srow,.ibrow{grid-template-columns:1fr 75px 36px}
+  .lvlbadge{display:none}
+  .g2{grid-template-columns:1fr}
+  .sco-top{grid-template-columns:1fr}
+  .sco-stats{grid-template-columns:1fr 1fr}
+  .dtop{grid-template-columns:1fr}
+  .dqs-box{display:none}
+  .stat-row{grid-template-columns:1fr 1fr}
+  .ccard{grid-template-columns:auto auto 1fr auto auto}
+  .ccard-verdict{align-items:flex-end}
+  .pill-gate-note{font-size:8.5px}
+  .quick-filter-row{flex-direction:column;align-items:stretch}
+  .quick-actions{justify-content:flex-end}
+  .compare-toggle-row{flex-direction:column;align-items:stretch}
+  .compare-toggle{align-self:flex-start}
+  .cmp-bar{flex-wrap:wrap}
+  .sticky-rp-lbl{display:none}
+  .how-grid{grid-template-columns:1fr}
+  .trust-bar-inner{gap:10px}
+  .trust-divider{display:none}
+  .proof-strip{flex-direction:column;align-items:flex-start}
+  .hero-cta-row{flex-direction:column;align-items:stretch}
+  .hero-cta-primary,.hero-cta-secondary{width:100%;text-align:center}
+  .trust-bar{flex-direction:column;align-items:flex-start;gap:8px}
+  .trust-sep{display:none}
+  body{padding-bottom:0}
+  .plan-field-grid{grid-template-columns:1fr}
+  .dstitle{align-items:flex-start}
+}
+@media(max-width:600px) and (min-width:1px){
+  body.has-mobile-cta{padding-bottom:64px}
+}
+</style>
+</head>
+<body>
+
+<div class="sticky-rp" id="stickyRp">
+  <div class="sticky-rp-left">
+    <span class="sticky-rp-num" id="stickyRpNum">—</span>
+    <span class="sticky-rp-lbl" id="stickyRpLbl">Rank Points</span>
+  </div>
+  <button class="sticky-rp-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ Top</button>
+</div>
+
+<header class="hero">
+<div class="hero-inner">
+  <h1>Which university courses<br><em>match your academic profile?</em></h1>
+  <p class="hero-sub">Compare your Rank Points with published NUS, NTU and SMU admissions data — course profiles, salaries and QS rankings, not just a grade table.</p>
+  <button class="hero-cta-primary" onclick="document.getElementById('alMode').scrollIntoView({behavior:'smooth',block:'start'})">Explore courses in about 60 seconds →</button>
+  <div class="trust-line">📊 Straight from NUS, NTU &amp; SMU's own published IGP data — not estimates · Updated 9 Jul 2026</div>
+</div>
+</header>
+
+<div class="mobile-sticky-cta" id="mobileStickyCta">
+  <button onclick="document.getElementById('alMode').scrollIntoView({behavior:'smooth',block:'start'});document.getElementById('mobileStickyCta').classList.remove('show')">Check my grades →</button>
+</div>
+
+<main class="page">
+
+<div class="mode-row-inline">
+  <button class="mode-btn act" onclick="setMode('al',this)">Got my A-Level grades</button>
+  <button class="mode-btn" onclick="setMode('ib',this)">Got my IB score</button>
+  <button class="mode-btn" onclick="setMode('plan',this)">Still picking subjects (J1)</button>
+</div>
+
+<div id="alMode">
+  <div class="card">
+    <div class="clbl">H2 subjects — minimum 3 <span class="required-tag">Required</span></div>
+    <div id="h2Grid"></div>
+    <button class="addbtn" onclick="addH2()">+ Add H2 subject</button>
+  </div>
+  <div class="card">
+    <div class="clbl">H1 General Paper <span class="required-tag">Required</span></div>
+    <div style="display:grid;grid-template-columns:1fr 110px;gap:8px;align-items:center">
+      <div style="font-size:13.5px;color:var(--ink2);font-weight:500">General Paper (GP)</div>
+      <select id="gpGrade"><option value="">Grade</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>U</option></select>
+    </div>
+  </div>
+  <div class="card" style="border-style:dashed;background:var(--bg)">
+    <div class="clbl">Optional subjects <span class="optional-tag">Optional</span></div>
+    <div class="g2">
+      <div><label class="olbl">H1 contrasting / 4th subject</label>
+        <select id="h1Subject" style="margin-bottom:6px"><option value="">Choose subject…</option></select>
+        <select id="h1Grade"><option value="">Grade — not taken</option><option value="A">A — 10 pts</option><option value="B">B — 8.75 pts</option><option value="C">C — 7.5 pts</option><option value="D">D — 6.25 pts</option><option value="E">E — 5 pts</option><option value="U">U — 0 pts</option></select>
+      </div>
+      <div><label class="olbl">Mother Tongue Language (MTL)</label>
+        <select id="mtlSubject" style="margin-bottom:6px"><option value="">Choose MTL…</option></select>
+        <select id="mtlGrade"><option value="">Grade — not taken</option><option value="A">A — 10 pts</option><option value="B">B — 8.75 pts</option><option value="C">C — 7.5 pts</option><option value="D">D — 6.25 pts</option><option value="E">E — 5 pts</option><option value="U">U — 0 pts</option></select>
+      </div>
+    </div>
+    <div class="infonote">These are only used if they <strong>improve</strong> your RP — no downside to filling them in. PW is pass/fail from 2026 and doesn't affect RP.</div>
+  </div>
+  <div class="card" style="border-style:dashed;background:var(--bg)">
+    <div class="clbl">H3 subject <span class="optional-tag">Optional</span></div>
+    <div class="g2">
+      <div><label class="olbl">H3 subject (if taken)</label>
+        <select id="h3Subject"><option value="">Not taken</option></select>
+      </div>
+      <div><label class="olbl">H3 grade</label>
+        <select id="h3Grade"><option value="">Grade</option><option value="Distinction">Distinction</option><option value="Merit">Merit</option><option value="Pass">Pass</option><option value="Ungraded">Ungraded</option></select>
+      </div>
+    </div>
+    <div class="infonote"><strong>H3 does not add points to your RP70</strong> — MOE/SEAB do not award rank points for H3. It's shown here because some courses use it for scholarship consideration or as a tie-breaker between equally-scoring applicants. We'll flag if a course you're viewing values it.</div>
+  </div>
+  <div id="alErr" class="err"></div>
+  <button class="calcbtn" onclick="calcAL()">See my rank points &amp; course matches →</button>
+  <div class="cta-meta">⏱ Takes about 60 seconds · No sign-up needed</div>
+</div>
+
+<div id="ibMode" class="hidden">
+  <div class="card"><div class="clbl">Higher Level (HL) — exactly 3 subjects <span class="required-tag">Required</span></div><div id="hlGrid"></div></div>
+  <div class="card"><div class="clbl">Standard Level (SL) — exactly 3 subjects <span class="required-tag">Required</span></div><div id="slGrid"></div></div>
+  <div class="card">
+    <div class="clbl">Core — TOK &amp; Extended Essay</div>
+    <div class="g2">
+      <div><label class="olbl">Theory of Knowledge (TOK)</label>
+        <select id="tokGrade" onchange="updateIBTotals()"><option value="">Grade</option><option>A</option><option>B</option><option>C</option><option>D</option><option value="E">E (fail)</option></select>
+      </div>
+      <div><label class="olbl">Extended Essay (EE)</label>
+        <select id="eeGrade" onchange="updateIBTotals()"><option value="">Grade</option><option>A</option><option>B</option><option>C</option><option>D</option><option value="E">E (fail)</option></select>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:.75rem">
+      <div class="igp-box"><div class="il">Subject pts</div><div class="iv" id="ibSubPts">—</div><div class="is">out of 42</div></div>
+      <div class="igp-box"><div class="il">TOK+EE bonus</div><div class="iv" id="ibBonus">—</div><div class="is">out of 3</div></div>
+    </div>
+  </div>
+  <div id="ibErr" class="err"></div>
+  <button class="calcbtn" onclick="calcIB()">See my IB score &amp; course matches →</button>
+  <div class="cta-meta">⏱ Takes about 60 seconds · No sign-up needed</div>
+</div>
+
+<div id="planMode" class="hidden">
+  <div class="card">
+    <div class="clbl">What are you aiming for?</div>
+    <p style="font-size:13px;color:var(--ink2);margin-bottom:.75rem;line-height:1.6">Pick a field you're interested in — we'll show you which H2 subjects give you the most options later, and which courses actually require them (not just "recommended").</p>
+    <div id="planFieldGrid" class="plan-field-grid"></div>
+  </div>
+  <div class="card" id="planResultCard" style="display:none">
+    <div class="clbl" id="planResultTitle">Recommended H2 combination</div>
+    <div id="planResultBody"></div>
+  </div>
+  <div class="infonote" style="margin-top:.5rem">This doesn't need your grades yet — it's for planning subject combinations <strong>before</strong> Promos or A-Levels. Come back once you have real grades to check exact course matches.</div>
+</div>
+
+<div id="results" class="results">
+  <div class="scohero">
+    <div class="sco-inner">
+      <div class="sco-top">
+        <div>
+          <div class="sco-label" id="scoLabel">Rank Points</div>
+          <div class="sco-num" id="scoNum">—</div>
+          <div class="sco-meta" id="scoMeta">—</div>
+          <div class="match-summary-banner" id="matchBanner">—</div>
+        </div>
+        <div class="sco-stats" id="scoStats" style="margin-top:0;max-width:300px"></div>
+      </div>
+    </div>
+  </div>
+  <div class="persistent-disclaimer">UniPath SG is an independent student project. It is not affiliated with or endorsed by NUS, NTU, SMU, MOE or SEAB. Results below are historical comparisons for course exploration and are not admission predictions.</div>
+  <button class="bktog" id="bkTog" onclick="togBk()">Show calculation breakdown</button>
+  <div class="bkarea" id="bkArea"></div>
+
+  <button class="whatif-toggle" onclick="toggleWhatIf()">
+    <span>🎚️ What-if: adjust grades to see live RP impact</span>
+    <span class="whatif-toggle-icon" id="whatifIcon">▾</span>
+  </button>
+  <div class="card whatif-panel" id="whatifPanel">
+    <div class="clbl">What-if grade slider</div>
+    <div id="whatifSliders"></div>
+    <div class="whatif-result">
+      <div>
+        <div style="font-size:11px;color:var(--ink3);font-family:'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.06em">Projected score</div>
+        <div class="whatif-result-num" id="whatifNum">—</div>
+      </div>
+      <div class="whatif-result-delta whatif-delta-same" id="whatifDelta">±0.00</div>
+    </div>
+    <button class="whatif-reset" onclick="resetWhatIf()">Reset to my actual grades</button>
+  </div>
+
+  <div class="card" style="margin-top:0">
+    <div class="clbl">Your course matches</div>
+    <button class="compare-toggle-big" id="compareToggleBtn" onclick="toggleCompareMode()">
+      <span class="compare-toggle-icon">⇄</span>
+      <span class="compare-toggle-text">
+        <span class="compare-toggle-label">Compare courses</span>
+        <span class="compare-toggle-desc">Pick 2–4 courses to see their grades, salaries and rankings side by side</span>
+      </span>
+    </button>
+    <div class="quick-filter-row">
+      <div class="filterbar" id="filterBar"></div>
+      <div class="quick-actions">
+        <button class="refine-toggle" onclick="toggleRefine()">⚙ Refine <span id="refineIcon">▾</span></button>
+      </div>
+    </div>
+    <div class="refine-panel" id="refinePanel">
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input type="text" class="search-input" id="searchInput" placeholder="Search courses, universities, or careers…" oninput="onSearch()">
+        <button class="search-clear" id="searchClear" onclick="clearSearch()" aria-label="Clear search">×</button>
+      </div>
+      <div class="search-count" id="searchCount"></div>
+      <div class="sort-row">
+        <label class="olbl" style="margin-bottom:4px">Sort courses by</label>
+        <select id="sortSelect" onchange="onSortChange()">
+          <option value="closest">Closest to your entered score (default)</option>
+          <option value="competitive-desc">Highest published reference first</option>
+          <option value="competitive-asc">Lowest published reference first</option>
+          <option value="az">Course name (A–Z)</option>
+        </select>
+      </div>
+      <div class="cat-legend" id="catLegend"></div>
+    </div>
+    <div class="legend">
+      <div class="legend-i"><span class="pill-neutral" style="background:#15803D;color:#fff;border-color:#15803D">Above range</span> at/above the published 90th-percentile profile</div>
+      <div class="legend-i"><span class="pill-neutral" style="background:#DCFCE7;color:#166534;border-color:#86EFAC">Within range</span> comfortably between the two published reference points</div>
+      <div class="legend-i"><span class="pill-neutral" style="background:#FEF3C7;color:#854D0E;border-color:#FBBF24">At lower reference</span> at or just above the published 10th-percentile profile itself</div>
+      <div class="legend-i"><span class="pill-neutral" style="background:#FEF9C3;color:#854D0E;border-color:#FDE047">Near lower range</span> up to 2 RP below the published 10th-percentile profile</div>
+      <div class="legend-i"><span class="pill-neutral" style="background:#FEE2E2;color:#991B1B;border-color:#FCA5A5">Below range</span> more than 2 RP below the published 10th-percentile profile</div>
+    </div>
+    <div class="disclaimer-inline">These labels describe a historical comparison only. They do not estimate or predict admission — see the disclaimer below for details.</div>
+    <div id="uniResults"></div>
+  </div>
+
+  <div class="disclaimer" id="disclaim"></div>
+</div>
+</main>
+
+<div class="cmp-bar" id="cmpBar">
+  <div class="cmp-bar-text"><strong id="cmpCount">0</strong> courses selected</div>
+  <button class="cmp-bar-btn secondary" onclick="clearCompare()">Clear</button>
+  <button class="cmp-bar-btn primary" onclick="openCompareView()">Compare →</button>
+</div>
+
+<section style="max-width:860px;margin:0 auto;padding:0 1.25rem 1rem">
+  <div class="card">
+    <div class="clbl">Frequently asked questions</div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Is this the official NUS/NTU/SMU admissions calculator? <span class="faq-icon">+</span></button>
+        <div class="faq-a">No — this is an independent tool, not affiliated with, endorsed by, or approved by NUS, NTU, SMU, MOE or SEAB. The Rank Points calculation follows MOE's published University Admission Score formula, and the IGP figures shown are copied from each university's own official releases. Always confirm final decisions on the university's own admissions portal.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Does being within the published IGP range mean I'll be admitted? <span class="faq-icon">+</span></button>
+        <div class="faq-a">No. Being within the published IGP range does not guarantee admission. The 10th-percentile IGP is not the lowest score admitted — approximately 10% of admitted students in the previous intake had results below this profile, through interviews, portfolios, holistic assessment or other considerations. Meeting or exceeding the published reference points is not sufficient on its own, and some applicants below the published 10th-percentile profile may still be admitted.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Is my grade data stored or shared anywhere? <span class="faq-icon">+</span></button>
+        <div class="faq-a">No. Everything runs in your browser — nothing you type is sent to a server, saved, or shared. Refreshing the page clears it completely.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">How is this different from the official university IGP page? <span class="faq-icon">+</span></button>
+        <div class="faq-a">The official pages give you a static table you have to manually compare against your own grades. This calculates your exact Rank Points for you, shows how that compares with the published reference range for every course at a glance, and adds QS rankings, real salary data, and named employers per course — all in one place.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">What if I'm still deciding my subject combination? <span class="faq-icon">+</span></button>
+        <div class="faq-a">Use the What-If slider after calculating your RP — it lets you drag individual subject grades up or down to see how your score and course matches would change, without re-entering everything.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="max-width:860px;margin:0 auto;padding:0 1.25rem 1rem">
+  <div class="card">
+    <div class="clbl">About this site</div>
+    <div style="font-size:13px;color:var(--ink2);line-height:1.75">
+      <p style="margin-bottom:.75rem">UniPath SG is built by <strong style="color:var(--ink)">Siddharth Rai</strong>, currently completing National Service and set to join <strong style="color:var(--ink)">NTU Computer Science in 2028</strong>. I built this because checking realistic admission chances at NUS, NTU and SMU meant cross-referencing three separate university PDFs by hand — I wanted a tool that actually did that properly, with real data, not rough guesses.</p>
+      <p style="margin-bottom:.75rem">I built it working directly with <strong style="color:var(--ink)">Claude AI 😉</strong> — end to end, in the actual code, not just describing what I wanted and waiting for a result. I wrote and edited logic myself, tested every change against real scenarios (including catching cases where the numbers didn't line up the way I expected and tracing through the code to find why), and made the calls on what got kept, cut, or rebuilt when something wasn't holding up. Claude handled a lot of the implementation and helped me move faster than I could have alone, but the two of us were both in the code — this wasn't me describing a product and someone else building it in a black box.</p>
+      <p style="margin-bottom:.75rem">That hands-on back-and-forth is why the data accuracy on this site matters to me more than how it looks. I've caught and corrected real errors in this data multiple times through direct re-verification against official sources — that's not a one-time thing, it's an ongoing standard I hold this project to.</p>
+      <p style="margin-bottom:.75rem">This is <strong style="color:var(--ink)">not affiliated with, endorsed by, or officially connected to</strong> NUS, NTU, SMU, MOE, or SEAB. It's built on top of data those institutions already publish publicly — it doesn't replace their official admissions pages, and every course links directly to the source so you can double-check.</p>
+      <p>Found something that looks wrong, or just want to say hi? Email me at <a href="mailto:siddharth.rai.learning02@gmail.com" style="color:var(--teal);text-decoration:none">siddharth.rai.learning02@gmail.com</a>, use the "Something look wrong?" link on any course, or fill out this <a href="https://docs.google.com/forms/d/e/1FAIpQLSeHTn3m7wVBDG9e0SWiDRmaiWEOv7RiP51r0hS8M885VCdwfw/viewform?usp=preview" target="_blank" style="color:var(--teal);text-decoration:none">quick feedback form</a> — genuinely reading every response.</p>
+    </div>
+  </div>
+</section>
+
+<section id="privacy" style="max-width:860px;margin:0 auto;padding:0 1.25rem 1rem">
+  <div class="card">
+    <div class="clbl">Privacy &amp; your data</div>
+    <div style="font-size:13px;color:var(--ink2);line-height:1.75">
+      <p style="margin-bottom:.75rem"><strong style="color:var(--ink)">Nothing you type is sent anywhere.</strong> Your grades, subject names, and calculated scores stay in your browser only. There's no server this data is sent to, no account, no login, and no tracking of what grades you enter.</p>
+      <p style="margin-bottom:.75rem">Refreshing or closing this page clears everything you've entered.</p>
+      <p>This site does not use cookies to track you across other sites, does not sell data (there is none collected to sell), and does not show ads.</p>
+    </div>
+  </div>
+</section>
+
+<section id="methodology" style="max-width:860px;margin:0 auto;padding:0 1.25rem 3rem">
+  <div class="card">
+    <div class="clbl">Methodology &amp; data sources</div>
+    <div style="font-size:13px;color:var(--ink2);line-height:1.75">
+      <p style="margin-bottom:.75rem"><strong style="color:var(--ink)">Rank Points (RP70).</strong> Calculated per MOE's revised University Admission Score (UAS) rules effective AY2026: your best 3 H2 subjects + H1 General Paper form the base score (max 70). This isn't a rounded-down version of the old system — NUS, NTU and SMU each confirm in their own official FAQ documents that the 4th H1/H2 content subject and H1 Mother Tongue Language are <em>only</em> included if they improve your score, in which case the total is rebased back to /70. Project Work is pass/fail only from AY2026 and does not contribute to RP at all. Verified directly against each university's own published "Revised UAS Computation" FAQ (NUS, NTU and SMU all publish near-identical wording, since this is a shared MOE-wide policy, not a university-specific choice).</p>
+      <p style="margin-bottom:.75rem"><strong style="color:var(--ink)">Published IGP references.</strong> The 10th and 90th percentile Indicative Grade Profiles shown are sourced from official AY2025/26 publications by NUS, NTU and SMU, re-verified directly against each university's live admissions page in July 2026. These are historical reference points, not cut-offs: the 10th-percentile profile is not the lowest score admitted — roughly 10% of admitted students in the previous intake had results below it, since interviews, portfolios, co-curricular record and competition for places all factor into final decisions. Each university's own IGP page notes that AY2026/2027 is the first intake under the revised 70-point scale, so this year's actual admissions data may differ from the AY2025/26 reference figures shown here — treat these as historical context, not a locked-in number or a prediction.</p>
+      <p style="margin-bottom:.75rem"><strong style="color:var(--ink)">QS Subject Rankings.</strong> World rankings by subject are from QS World University Rankings by Subject 2026, published by Quacquarelli Symonds. These are separate from IGP data and reflect research output, employer reputation, and academic reputation surveys — not admission difficulty.</p>
+      <p style="margin-bottom:.75rem"><strong style="color:var(--ink)">Salary &amp; employment data.</strong> Median gross monthly salary and employment rates are drawn from the Graduate Employment Survey (GES) 2025, a joint survey by NUS, NTU, SMU, SIT, SUSS and SUTD conducted six months after graduation.</p>
+      <p style="margin-bottom:.75rem"><strong style="color:var(--ink)">Employer &amp; career data.</strong> Named employers and roles are illustrative of common hiring patterns based on published graduate destination data, career fair participants, and industry placement reports for each school. They are representative examples, not an exhaustive or guaranteed list.</p>
+      <p><strong style="color:var(--ink)">Course fit indicator.</strong> When you open a course's detail view, your score is plotted against that specific course's own published 10th and 90th percentile IGP — not a cohort-wide percentile. We deliberately do not show a "top X% of all A-Level/IB students" statistic anywhere on this site, because MOE and SEAB do not publish that data publicly, and we won't estimate a number we can't verify.</p>
+    </div>
+  </div>
+</section>
+
+<div class="overlay" id="overlay" onclick="closeDrawer()"></div>
+<div class="drawer" id="drawer">
+  <div class="dhandle"></div>
+  <div class="dinner">
+    <button class="dclose" onclick="closeDrawer()" aria-label="Close course details">×</button>
+    <div class="dtop">
+      <div>
+        <div class="dcat" id="dCat"></div>
+        <div class="dtitle" id="dTitle"></div>
+        <div><span class="duni-tag" id="dUniTag"></span></div>
+        <div class="dpills" id="dPills" style="margin-top:.6rem"></div>
+      </div>
+      <div class="dqs-box" id="dQsBox"></div>
+    </div>
+    <div id="dBody"></div>
+  </div>
+</div>
+
+<footer class="sfooter">
+  <div style="font-size:13px;color:rgba(255,255,255,.6);margin-bottom:8px">Built by <strong style="color:#fff">Siddharth Rai</strong>, with Claude AI 😉 · A self-taught project, not a company</div>
+  <div style="margin-bottom:8px">
+    <a href="#about" class="footer-link">About</a>
+    <span style="color:rgba(255,255,255,.2)">·</span>
+    <a href="#privacy" class="footer-link">Privacy</a>
+    <span style="color:rgba(255,255,255,.2)">·</span>
+    <a href="#methodology" class="footer-link">Methodology</a>
+    <span style="color:rgba(255,255,255,.2)">·</span>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeHTn3m7wVBDG9e0SWiDRmaiWEOv7RiP51r0hS8M885VCdwfw/viewform?usp=preview" target="_blank" class="footer-link">💬 Feedback</a>
+  </div>
+  <div style="margin-bottom:8px">
+    <a href="mailto:siddharth.rai.learning02@gmail.com" class="footer-link">✉ siddharth.rai.learning02@gmail.com</a>
+  </div>
+  IGP data: NUS/NTU/SMU official AY2025/26 publications · QS Subject Rankings 2026 · GES 2025 (MOE)
+</footer>
+
+<script>
+const H2P={A:20,B:17.5,C:15,D:12.5,E:10,S:5,U:0};
+const H1P={A:10,B:8.75,C:7.5,D:6.25,E:5,U:0};
+
+// ═══════════════════════════════
+// OFFICIAL SEAB SUBJECT LISTS (2026 syllabus, school candidates)
+// Source: seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026
+// ═══════════════════════════════
+const H2_SUBJECTS=[
+  'Art','Biology','Chemistry','Chinese Language and Literature','China Studies in English','China Studies in Chinese',
+  'Computing','Economics','English Language and Linguistics','Further Mathematics','Geography','History',
+  'Knowledge and Inquiry','Literature in English','Malay Language and Literature','Management of Business',
+  'Mathematics','Music','Physics','Principles of Accounting','Tamil Language and Literature',
+  'Theatre Studies and Drama','Translation (Chinese)',
+  'French','German','Japanese','Spanish',
+].sort();
+
+const H1_CONTRASTING_SUBJECTS=[
+  'Art','Economics','French','General Paper','Geography','German','History','Japanese',
+  'Literature in English','Mathematics','Physics',
+].sort();
+
+const MTL_SUBJECTS=[
+  'Chinese Language (H1)','Malay Language (H1)','Tamil Language (H1)','Bengali (H1)','Gujarati (H1)',
+  'Hindi (H1)','Panjabi (H1)','Urdu (H1)','Chinese B','Malay B','Tamil B',
+  'Chinese Language and Literature (H2)','Malay Language and Literature (H2)','Tamil Language and Literature (H2)',
+];
+
+// H3 subjects — do NOT contribute to RP70 (confirmed: MOE/SEAB do not award RP points for H3).
+// H3 is used for scholarship consideration and some course-specific tie-breaking only.
+const H3_SUBJECTS=[
+  'Art','Biology','Chemistry','Chinese Language and Literature','Economics','Geography','History',
+  'Literature in English','Malay Language and Literature','Mathematics','Music','Physics',
+  'Tamil Language and Literature',
+].sort();
+
+// ═══════════════════════════════
+// OFFICIAL IB DIPLOMA SUBJECT LIST — grouped by IB's own 6 subject groups.
+// Available at both HL and SL unless the IB restricts otherwise (noted where relevant).
+// Source: IB Diploma Programme subject groups (ibo.org), 2026 curriculum.
+// ═══════════════════════════════
+const IB_SUBJECT_GROUPS=[
+  {group:'Group 1 — Studies in Language & Literature',subjects:[
+    'English A: Language and Literature','English A: Literature','Chinese A: Language and Literature',
+    'Chinese A: Literature','Malay A: Language and Literature','Literature and Performance (SL only)',
+  ]},
+  {group:'Group 2 — Language Acquisition',subjects:[
+    'English B','Chinese B','Malay B','French B','Spanish B','German B','Japanese B',
+    'French Ab Initio (SL only)','Spanish Ab Initio (SL only)','Mandarin Ab Initio (SL only)',
+    'Classical Greek','Latin',
+  ]},
+  {group:'Group 3 — Individuals & Societies',subjects:[
+    'Business Management','Economics','Geography','History','Psychology','Global Politics',
+    'Philosophy','Environmental Systems and Societies (SL only)','Information Technology in a Global Society',
+  ]},
+  {group:'Group 4 — Sciences',subjects:[
+    'Biology','Chemistry','Physics','Computer Science','Design Technology',
+    'Sports, Exercise and Health Science','Environmental Systems and Societies (SL only)',
+  ]},
+  {group:'Group 5 — Mathematics',subjects:[
+    'Mathematics: Analysis and Approaches','Mathematics: Applications and Interpretation',
+  ]},
+  {group:'Group 6 — The Arts (or a 2nd Group 3/4 subject instead)',subjects:[
+    'Visual Arts','Music','Theatre','Dance','Film','Literature and Performance (SL only)',
+  ]},
+];
+const IB_SUBJECTS_FLAT=IB_SUBJECT_GROUPS.flatMap(g=>g.subjects);
+
+const CATS={
+  comp:{label:'Computing & IT',color:'var(--c-comp)',bg:'var(--c-comp-a)'},
+  eng:{label:'Engineering',color:'var(--c-eng)',bg:'var(--c-eng-a)'},
+  biz:{label:'Business & Finance',color:'var(--c-biz)',bg:'var(--c-biz-a)'},
+  law:{label:'Law',color:'var(--c-law)',bg:'var(--c-law-a)'},
+  med:{label:'Medicine & Health',color:'var(--c-med)',bg:'var(--c-med-a)'},
+  sci:{label:'Science',color:'var(--c-sci)',bg:'var(--c-sci-a)'},
+  arts:{label:'Arts & Design',color:'var(--c-arts)',bg:'var(--c-arts-a)'},
+  soc:{label:'Social Sciences & Humanities',color:'var(--c-soc)',bg:'var(--c-soc-a)'},
+  dblmajor:{label:'Double Major',color:'#B45309',bg:'rgba(180,83,9,.1)'},
+};
+
+// Overall university QS World Ranking history — verified against official NUS/NTU press releases
+// and QS World University Rankings archives. This is UNIVERSITY-LEVEL (overall), not per-course/
+// per-subject, because QS does not publish a reliable 10-year per-course ranking history and we
+// won't fabricate one. Shown transparently as "university trend" in the drawer.
+// General (university-level, not course-specific) guidance on holistic admissions / extracurriculars.
+// No university publishes a course-by-course "these activities help this course" rubric, so this is
+// intentionally the same text for every course at a given university — sourced from each university's
+// own admissions pages (NUS Aptitude-Based Admissions, NTU ABA, SMU holistic admissions statement).
+const UNI_ABA={
+  NUS:{desc:'NUS asks every applicant — regardless of grades — to list up to 4 achievements or activities (CCAs, competitions, leadership roles, volunteering, notable projects or work experience) and answer a short response question. NUS gives examples like Olympiad medals, representing Singapore in arts or sport, and leadership positions outside school. For Medicine specifically, if your score falls just below the published reference profile, a separate portfolio-based scheme (ABAS) can still be considered.'},
+  NTU:{desc:'NTU runs Aptitude-Based Admissions as a distinct step: a short essay (up to 500 words) plus at least one appraisal form from a teacher or CCA advisor who isn\u2019t a family member. NTU\u2019s own page notes that shortlisted candidates may be invited to an interview and asked to show supporting evidence of what they wrote about.'},
+  SMU:{desc:'SMU doesn\u2019t run a separate scheme — every application is assessed holistically as standard practice. SMU\u2019s stated criteria include leadership in co-curricular activities, community service and volunteering, notable awards, and relevant work or internship experience. This lines up with SMU interviewing essentially all shortlisted applicants across every programme.'},
+};
+
+const QS_TREND={
+  NUS:[{y:2020,r:11},{y:2021,r:11},{y:2022,r:11},{y:2023,r:11},{y:2024,r:8},{y:2025,r:8},{y:2026,r:8}],
+  NTU:[{y:2020,r:13},{y:2021,r:13},{y:2022,r:12},{y:2023,r:19},{y:2024,r:26},{y:2025,r:15},{y:2026,r:12}],
+  SMU:null, // SMU is a specialist (business-focused) university not consistently ranked in QS overall WUR — omitted rather than estimated.
+};
+
+const DB=[
+{u:'NUS',cat:'law',n:'Law',g10:'AAA/A',g90:'AAA/A',rp:70,in:252,qs:'#11',qsN:11,sal:5800,emp:96,
+ desc:'Ranked #11 globally in Law (QS 2026). The LLB at NUS covers Singapore, Commonwealth and international law across 4 years. Known for rigorous mooting, strong Bar and firm placement.',
+ igpNote:'Interview required. Essentially all admitted students scored AAA/A.',
+ employerTypes:['Law firms (various practice areas)','Government legal service','In-house legal departments (banks, corporations)'],
+ careers:['Advocate & Solicitor','Corporate lawyer','Public prosecutor','In-house counsel','Legal academic'],
+ dur:'4 years',award:'LLB (Hons)'},
+{u:'NUS',cat:'med',n:'Medicine (MBBS)',g10:'AAA/A',g90:'AAA/A',rp:70,in:286,qs:'#22',qsN:22,sal:6500,emp:100,
+ desc:'Yong Loo Lin School of Medicine, ranked #22 globally (QS 2026). 5-year programme with early clinical years at NUH, SGH and affiliated hospitals. One of only two medical schools in Singapore.',
+ igpNote:'Interview + BMAT/pre-admission assessment required.',
+ employerTypes:['Public healthcare institutions (hospitals, polyclinics)','Private healthcare providers','Government health agencies','Pharmaceutical & healthcare companies'],
+ careers:['Medical officer','Specialist/Consultant','Surgeon','Public health physician','Physician-scientist'],
+ dur:'5 years',award:'MBBS'},
+{u:'NUS',cat:'med',n:'Dentistry',g10:'AAA/A',g90:'AAA/A',rp:70,in:80,qs:'#19',qsN:19,sal:4550,emp:100,
+ desc:'The only dental school in Singapore, ranked #19 globally (QS 2026). 5-year programme at NUS Faculty of Dentistry with clinical training at NDCS.',
+ igpNote:'Interview required.',
+ employerTypes:['Public healthcare institutions (hospitals, polyclinics)','Private healthcare providers','Government health agencies','Pharmaceutical & healthcare companies'],
+ careers:['Dentist (private/public)','Specialist (orthodontics/oral surgery)','Dental researcher','Dental lecturer'],
+ dur:'5 years',award:'BDS'},
+{u:'NUS',cat:'med',n:'Nursing',g10:'CCD/C',g90:'ABB/B',rp:50,in:343,qs:'#8',qsN:8,sal:4200,emp:96,
+ desc:'Alice Lee Centre for Nursing Studies, ranked #8 globally in Nursing (QS 2026). 3-year programme covering acute, community and specialist nursing with clinical placements at NUHS hospitals.',
+ igpNote:'Interview required.',
+ employerTypes:['Public healthcare institutions (hospitals, polyclinics)','Private healthcare providers','Government health agencies','Pharmaceutical & healthcare companies'],
+ careers:['Staff nurse','Nurse clinician','Nurse educator','Community nurse','Advanced practice nurse'],
+ dur:'3 years',award:'BN'},
+{u:'NUS',cat:'med',n:'Pharmacy',g10:'AAA/C',g90:'AAA/A',rp:67.5,in:193,qs:'#8',qsN:8,sal:4475,emp:97,
+ desc:'NUS Pharmacy ranked #8 globally (QS 2026). 4-year programme covering pharmaceutical sciences, pharmacokinetics, and clinical pharmacy.',
+ igpNote:'Interview required. H2 Chemistry and Biology strongly recommended.',
+ employerTypes:['Public healthcare institutions (hospitals, polyclinics)','Private healthcare providers','Government health agencies','Pharmaceutical & healthcare companies'],
+ careers:['Clinical pharmacist','Hospital pharmacist','Pharmaceutical R&D','Drug regulatory affairs'],
+ dur:'4 years',award:'B.Pharm (Hons)'},
+{u:'NUS',cat:'med',n:'Pharmaceutical Science',g10:'AAA/A',g90:'AAA/A',rp:70,in:65,qs:'#8',qsN:8,sal:4500,emp:95,
+ desc:'Research-intensive pharmaceutical sciences programme focused on drug discovery, formulation and translational research. Distinct from the clinical Pharmacy programme.',
+ igpNote:'H2 Chemistry and Biology strongly recommended.',
+ employerTypes:['Public healthcare institutions (hospitals, polyclinics)','Private healthcare providers','Government health agencies','Pharmaceutical & healthcare companies'],
+ careers:['Drug researcher','Formulation scientist','Regulatory affairs officer','Academic researcher'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NUS',cat:'comp',n:'Computer Science',g10:'AAA/A',g90:'AAA/A',rp:70,in:893,qs:'#4',qsN:4,sal:6400,emp:91,
+ desc:'School of Computing, ranked #4 globally in CS & IS (QS 2026). Specialisations in AI, algorithms, security, software engineering and systems.',
+ igpNote:'H2 Mathematics strongly recommended.',
+ employerTypes:['Technology companies (software, cloud, e-commerce)','Financial institutions (technology & analytics roles)','Government technology agencies','Consulting firms (technology practice)','Startups'],
+ careers:['Software engineer','ML/AI engineer','Quantitative developer','Data scientist','Startup founder'],
+ dur:'4 years',award:'B.Comp (Hons)'},
+{u:'NUS',cat:'comp',n:'Business Analytics',g10:'AAA/A',g90:'AAA/A',rp:70,in:274,qs:'#4',qsN:4,sal:5700,emp:93,
+ desc:'SoC programme combining data engineering, machine learning and business strategy. One of the most consistently employable NUS programmes.',
+ igpNote:'H2 Mathematics essential.',
+ employerTypes:['Technology companies (software, cloud, e-commerce)','Financial institutions (technology & analytics roles)','Government technology agencies','Consulting firms (technology practice)','Startups'],
+ careers:['Business analyst','Data engineer','Analytics consultant','Product analyst','Data scientist'],
+ dur:'4 years',award:'B.Comp (Hons)'},
+{u:'NUS',cat:'comp',n:'Business AI Systems',g10:'AAA/B',g90:'AAA/A',rp:68.75,in:93,qs:'#4',qsN:4,sal:6000,emp:93,
+ desc:'NEW from AY2025/26. Focuses on AI-driven business systems — LLMs, intelligent automation, and enterprise AI. Joint SoC/NBS programme.',
+ igpNote:'New course — limited historical IGP data.',
+ employerTypes:['Technology companies (software, cloud, e-commerce)','Financial institutions (technology & analytics roles)','Government technology agencies','Consulting firms (technology practice)','Startups'],
+ careers:['AI systems engineer','AI product manager','Enterprise AI consultant','ML engineer'],
+ dur:'4 years',award:'B.Comp / BBA (Hons)'},
+{u:'NUS',cat:'comp',n:'Information Security',g10:'AAA/B',g90:'AAA/A',rp:68.75,in:47,qs:'#4',qsN:4,sal:6000,emp:88,
+ desc:'Specialist cybersecurity degree at SoC. Covers cryptography, network security, digital forensics and malware analysis.',
+ igpNote:'',
+ employerTypes:['Technology companies (software, cloud, e-commerce)','Financial institutions (technology & analytics roles)','Government technology agencies','Consulting firms (technology practice)','Startups'],
+ careers:['Cybersecurity analyst','Penetration tester','Security architect','Digital forensics analyst'],
+ dur:'4 years',award:'B.Comp (Hons)'},
+{u:'NUS',cat:'comp',n:'Computer Engineering',g10:'AAA/A',g90:'AAA/A',rp:70,in:203,qs:'#4',qsN:4,sal:5600,emp:91,
+ desc:'Joint SoC / College of Design & Engineering programme bridging hardware and software. NUS Engineering ranked #8 globally (QS 2026).',
+ igpNote:'H2 Mathematics + Physics recommended.',
+ employerTypes:['Technology companies (software, cloud, e-commerce)','Financial institutions (technology & analytics roles)','Government technology agencies','Consulting firms (technology practice)','Startups'],
+ careers:['Hardware engineer','Embedded systems developer','Network engineer','Semiconductor engineer'],
+ dur:'4 years',award:'BEng (Hons)'},
+{u:'NUS',cat:'biz',n:'Business Administration',g10:'AAA/C',g90:'AAA/A',rp:67.5,in:914,qs:'#8',qsN:8,sal:6000,emp:92,
+ desc:'NUS Business School ranked #8 globally (QS 2026). Double majors available in Finance, Marketing, Analytics. Mandatory overseas exposure (NOC).',
+ igpNote:'Interview required.',
+ employerTypes:['Banks and financial institutions','Management consulting firms','Multinational corporations (various sectors)','Government economic agencies'],
+ careers:['Investment banker','Management consultant','Brand manager','Finance analyst','Entrepreneur'],
+ dur:'4 years',award:'BBA (Hons)'},
+{u:'NUS',cat:'sci',n:'Data Science & Economics',g10:'AAA/A',g90:'AAA/A',rp:70,in:103,qs:'Top 10',qsN:10,sal:5500,emp:94,
+ desc:'Rigorous interdisciplinary programme blending econometrics, machine learning and statistics.',
+ igpNote:'H2 Mathematics essential.',
+ employerTypes:['Research institutions (A*STAR and affiliated centres)','Pharmaceutical & biotechnology companies','Government science & technology agencies','Universities (postgraduate/academic pathway)'],
+ careers:['Data scientist','Quantitative economist','Policy analyst','Financial analyst'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NUS',cat:'sci',n:'Environmental Studies',g10:'AAA/B',g90:'AAA/A',rp:68.75,in:45,qs:'Top 30',qsN:30,sal:4200,emp:90,
+ desc:'Interdisciplinary programme covering environmental science, policy, and social dimensions of sustainability.',
+ igpNote:'',
+ employerTypes:['Research institutions (A*STAR and affiliated centres)','Pharmaceutical & biotechnology companies','Government science & technology agencies','Universities (postgraduate/academic pathway)'],
+ careers:['Environmental consultant','Sustainability analyst','Policy officer','ESG researcher'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NUS',cat:'sci',n:'Food Science & Technology',g10:'AAA/C',g90:'AAA/A',rp:67.5,in:45,qs:'Top 50',qsN:50,sal:4000,emp:91,
+ desc:'Combines food chemistry, microbiology, engineering and nutrition. Connects to A*STAR SIFBI and industry partners.',
+ igpNote:'H2 Biology and Chemistry recommended.',
+ employerTypes:['Research institutions (A*STAR and affiliated centres)','Pharmaceutical & biotechnology companies','Government science & technology agencies','Universities (postgraduate/academic pathway)'],
+ careers:['Food scientist','Product development scientist','Food safety officer','Foodtech researcher'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NUS',cat:'soc',n:'Humanities & Sciences',g10:'ABB/C',g90:'AAA/A',rp:62.5,in:1976,qs:'Top 10',qsN:10,sal:4200,emp:89,
+ desc:'Broad interdisciplinary framework covering economics, social sciences, life sciences, data science and humanities. Students declare a primary major after Year 1.',
+ igpNote:'Entry is to the broad CHS programme — specific major matters more for careers.',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Varies by declared major — Economics, Life Sciences, Psychology, Sociology, etc.'],
+ dur:'4 years',award:'BSc / BA (Hons)'},
+{u:'NUS',cat:'soc',n:'Philosophy, Politics & Economics',g10:'AAA/A',g90:'AAA/A',rp:70,in:43,qs:'Top 10',qsN:10,sal:5000,emp:91,
+ desc:'NUS PPE is modelled on Oxford\'s famous programme. Rigorous across all three disciplines. Interview-based admissions.',
+ igpNote:'Interview required.',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Policy analyst','Civil servant','Diplomat','Management consultant'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NUS',cat:'eng',n:'Engineering (various)',g10:'BBB/C',g90:'AAA/A',rp:60,in:1259,qs:'#8',qsN:8,sal:4900,emp:88,
+ desc:'NUS College of Design & Engineering covers Civil, Mechanical, Chemical, Industrial & Systems, Materials and Electrical Engineering. Ranked #8 globally (QS 2026).',
+ igpNote:'H2 Mathematics + Physics required for most disciplines.',
+ employerTypes:['Engineering & manufacturing firms','Government agencies (infrastructure, defence, statutory boards)','Consulting engineering firms','Semiconductor & electronics companies'],
+ careers:['Process engineer','Civil/structural engineer','Mechanical engineer','Chemical engineer'],
+ dur:'4 years',award:'BEng (Hons)'},
+{u:'NUS',cat:'arts',n:'Architecture',g10:'CCC/C',g90:'AAB/B',rp:52.5,in:165,qs:'Top 30',qsN:30,sal:4600,emp:100,
+ desc:'4+2 year programme leading to B.Arch + M.Arch. Strong studio culture and international exchange.',
+ igpNote:'Interview + portfolio required.',
+ employerTypes:['Design & architecture practices','Government planning & built-environment agencies','Property development firms','Creative/media studios'],
+ careers:['Architect','Urban designer','Interior designer','Project developer'],
+ dur:'4+2 years',award:'B.Arch + M.Arch'},
+{u:'NUS',cat:'arts',n:'Industrial Design',g10:'BBC/B',g90:'AAA/A',rp:58.75,in:43,qs:'Top 50',qsN:50,sal:3500,emp:88,
+ desc:'Product and industrial design programme emphasising human-centred design and sustainability. Portfolio-based admissions.',
+ igpNote:'Interview + portfolio required.',
+ employerTypes:['Design & architecture practices','Government planning & built-environment agencies','Property development firms','Creative/media studios'],
+ careers:['Industrial designer','UX designer','Product manager','Design consultant'],
+ dur:'4 years',award:'BID (Hons)'},
+{u:'NUS',cat:'eng',n:'Landscape Architecture',g10:'CCC/B',g90:'AAB/C',rp:53.75,in:47,qs:'Top 50',qsN:50,sal:3800,emp:89,
+ desc:'Interdisciplinary programme covering landscape planning, ecology and urban design. Strong demand at NParks and planning consultancies.',
+ igpNote:'Interview + portfolio required.',
+ employerTypes:['Engineering & manufacturing firms','Government agencies (infrastructure, defence, statutory boards)','Consulting engineering firms','Semiconductor & electronics companies'],
+ careers:['Landscape architect','Urban planner','Environmental planner'],
+ dur:'4 years',award:'BLA (Hons)'},
+
+{u:'NTU',cat:'med',n:'Medicine (LKCMedicine)',g10:'AAA/A',g90:'AAA/A',rp:70,in:189,qs:'Top 50',qsN:50,sal:6500,emp:100,
+ desc:'Lee Kong Chian School of Medicine — joint NTU/Imperial College London. Graduates receive an NTU MBBS degree. Early clinical exposure at TTSH and NTFGH.',
+ igpNote:'Interview required. H2 Biology + Chemistry strongly recommended.',
+ employerTypes:['Public healthcare institutions (hospitals, polyclinics)','Private healthcare providers','Government health agencies','Pharmaceutical & healthcare companies'],
+ careers:['Medical officer','Specialist','Surgeon','Public health physician'],
+ dur:'5 years',award:'MBBS'},
+{u:'NTU',cat:'eng',n:'Renaissance Engineering',g10:'AAA/A',g90:'AAA/A',rp:70,in:62,qs:'#4',qsN:4,sal:5800,emp:96,
+ desc:'NTU\'s elite interdisciplinary engineering honours programme. Covers all engineering disciplines plus business and leadership. Interview-based, small cohort.',
+ igpNote:'Interview required. Scholarships frequently awarded (SPH, DSTA, SAF).',
+ employerTypes:['Engineering & manufacturing firms','Government agencies (infrastructure, defence, statutory boards)','Consulting engineering firms','Semiconductor & electronics companies'],
+ careers:['Technology leader','Engineering consultant','Defence engineer','Product manager'],
+ dur:'4 years',award:'BEng (Hons) + MBA modules'},
+{u:'NTU',cat:'comp',n:'Computer Science',g10:'AAB/C',g90:'AAA/A',rp:65,in:487,qs:'#6',qsN:6,sal:5500,emp:89,
+ desc:'NTU SCSE ranked #6 globally in CS & IS (QS 2026). Known for AI, distributed systems, and data science. NTU #1 in Asia for data science research.',
+ igpNote:'H2 Mathematics recommended.',
+ employerTypes:['Technology companies (software, cloud, e-commerce)','Financial institutions (technology & analytics roles)','Government technology agencies','Consulting firms (technology practice)','Startups'],
+ careers:['Software engineer','AI researcher','Data scientist','Cloud architect'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'comp',n:'Data Science & Artificial Intelligence',g10:'AAB/B',g90:'AAA/A',rp:66.25,in:202,qs:'#4',qsN:4,sal:5800,emp:94,
+ desc:'NTU DSAI ranked #4 globally and #1 in Asia in Data Science & AI (QS 2026). One of the world\'s top AI programmes.',
+ igpNote:'H2 Mathematics essential. Physics advantageous.',
+ employerTypes:['Technology companies (software, cloud, e-commerce)','Financial institutions (technology & analytics roles)','Government technology agencies','Consulting firms (technology practice)','Startups'],
+ careers:['AI/ML engineer','Research scientist','Data scientist','Quantitative researcher'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'comp',n:'Computer Engineering',g10:'AAC/C',g90:'AAA/A',rp:62.5,in:253,qs:'#4',qsN:4,sal:6950,emp:96,
+ desc:'CCDS programme combining hardware and software — the highest-paying NTU undergraduate programme in GES 2025 at $6,950 median.',
+ igpNote:'H2 Mathematics + Physics recommended.',
+ employerTypes:['Technology companies (software, cloud, e-commerce)','Financial institutions (technology & analytics roles)','Government technology agencies','Consulting firms (technology practice)','Startups'],
+ careers:['Semiconductor engineer','Embedded systems developer','Hardware engineer','Systems architect'],
+ dur:'4 years',award:'BEng (Hons)'},
+{u:'NTU',cat:'comp',n:'Artificial Intelligence and Society',g10:'ABC/C',g90:'AAA/A',rp:60,in:27,qs:'#4',qsN:4,sal:5000,emp:90,
+ desc:'Interdisciplinary programme examining AI from technical and societal perspectives — AI ethics, policy, human-AI interaction.',
+ igpNote:'New course — limited historical IGP.',
+ employerTypes:['Technology companies (software, cloud, e-commerce)','Financial institutions (technology & analytics roles)','Government technology agencies','Consulting firms (technology practice)','Startups'],
+ careers:['AI policy analyst','AI ethics researcher','Tech policy officer'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'eng',n:'Aerospace Engineering',g10:'ABC/B',g90:'AAA/A',rp:61.25,in:103,qs:'#4',qsN:4,sal:4800,emp:92,
+ desc:'One of Southeast Asia\'s only dedicated Aerospace Engineering programmes. Covers aerodynamics, propulsion, avionics and structures.',
+ igpNote:'H2 Mathematics + Physics essential.',
+ employerTypes:['Engineering & manufacturing firms','Government agencies (infrastructure, defence, statutory boards)','Consulting engineering firms','Semiconductor & electronics companies'],
+ careers:['Aerospace engineer','Avionics engineer','Structural analyst','MRO engineer'],
+ dur:'4 years',award:'BEng (Hons)'},
+{u:'NTU',cat:'eng',n:'Bioengineering',g10:'BCC/B',g90:'AAA/A',rp:56.25,in:119,qs:'Top 30',qsN:30,sal:4200,emp:91,
+ desc:'Combines engineering principles with biomedical sciences — medical devices, biosensors, tissue engineering and bioinformatics.',
+ igpNote:'H2 Biology recommended.',
+ employerTypes:['Engineering & manufacturing firms','Government agencies (infrastructure, defence, statutory boards)','Consulting engineering firms','Semiconductor & electronics companies'],
+ careers:['Biomedical engineer','Medical device developer','Clinical engineer'],
+ dur:'4 years',award:'BEng (Hons)'},
+{u:'NTU',cat:'eng',n:'Chemical & Biomolecular Engineering',g10:'BCC/C',g90:'AAA/A',rp:55,in:178,qs:'#4',qsN:4,sal:4400,emp:90,
+ desc:'Covers process design, reaction engineering, thermodynamics and biotechnology. Strong petrochemical/pharmaceutical industry links.',
+ igpNote:'H2 Chemistry + Mathematics recommended.',
+ employerTypes:['Engineering & manufacturing firms','Government agencies (infrastructure, defence, statutory boards)','Consulting engineering firms','Semiconductor & electronics companies'],
+ careers:['Chemical/process engineer','Pharmaceutical engineer','R&D scientist'],
+ dur:'4 years',award:'BEng (Hons)'},
+{u:'NTU',cat:'eng',n:'Civil Engineering',g10:'CCD/D',g90:'AAB/B',rp:48.75,in:119,qs:'#3',qsN:3,sal:4200,emp:96,
+ desc:'NTU Civil Engineering is top 10 globally (QS 2026). Covers structural, geotechnical, environmental and transportation engineering.',
+ igpNote:'H2 Mathematics + Physics recommended.',
+ employerTypes:['Engineering & manufacturing firms','Government agencies (infrastructure, defence, statutory boards)','Consulting engineering firms','Semiconductor & electronics companies'],
+ careers:['Civil/structural engineer','Transport engineer','Geotechnical engineer'],
+ dur:'4 years',award:'BEng (Hons)'},
+{u:'NTU',cat:'eng',n:'Electrical & Electronic Engineering',g10:'CCC/D',g90:'AAA/C',rp:51.25,in:688,qs:'#4',qsN:4,sal:4800,emp:86,
+ desc:'NTU EEE is ranked #4 globally (QS 2026). Largest engineering programme at NTU. Specialisations in power, microelectronics, signal processing.',
+ igpNote:'H2 Mathematics + Physics recommended.',
+ employerTypes:['Engineering & manufacturing firms','Government agencies (infrastructure, defence, statutory boards)','Consulting engineering firms','Semiconductor & electronics companies'],
+ careers:['Electronics engineer','Power systems engineer','Semiconductor engineer','Telecom engineer'],
+ dur:'4 years',award:'BEng (Hons)'},
+{u:'NTU',cat:'eng',n:'Environmental Engineering',g10:'BCC/D',g90:'AAA/B',rp:53.75,in:54,qs:'Top 20',qsN:20,sal:4300,emp:90,
+ desc:'Combines civil engineering with environmental science — water treatment, air quality, waste management. Growing demand with Green Plan 2030.',
+ igpNote:'H2 Chemistry or Biology recommended.',
+ employerTypes:['Engineering & manufacturing firms','Government agencies (infrastructure, defence, statutory boards)','Consulting engineering firms','Semiconductor & electronics companies'],
+ careers:['Water/wastewater engineer','Environmental consultant','Sustainability engineer'],
+ dur:'4 years',award:'BEng (Hons)'},
+{u:'NTU',cat:'comp',n:'Information Engineering & Media',g10:'BCC/D',g90:'ABC/B',rp:53.75,in:120,qs:'#4',qsN:4,sal:4600,emp:90,
+ desc:'Bridges communication engineering (wireless, networking, multimedia) and media technology — 5G systems, audio/video processing.',
+ igpNote:'',
+ employerTypes:['Technology companies (software, cloud, e-commerce)','Financial institutions (technology & analytics roles)','Government technology agencies','Consulting firms (technology practice)','Startups'],
+ careers:['Telecom engineer','Broadcast engineer','Network engineer'],
+ dur:'4 years',award:'BEng (Hons)'},
+{u:'NTU',cat:'eng',n:'Maritime Studies',g10:'BCC/C',g90:'ABC/B',rp:55,in:135,qs:'Top 50',qsN:50,sal:4200,emp:89,
+ desc:'Only maritime-focused engineering degree in Singapore — naval architecture, marine engineering, port logistics. Strong ties with MPA.',
+ igpNote:'',
+ employerTypes:['Engineering & manufacturing firms','Government agencies (infrastructure, defence, statutory boards)','Consulting engineering firms','Semiconductor & electronics companies'],
+ careers:['Marine engineer','Naval architect','Port operations manager','Shipping manager'],
+ dur:'4 years',award:'BEng (Hons)'},
+{u:'NTU',cat:'eng',n:'Materials Engineering',g10:'BCC/D',g90:'AAA/A',rp:53.75,in:176,qs:'#2',qsN:2,sal:4200,emp:90,
+ desc:'NTU Materials Science is ranked #2 globally (QS 2026) — the highest-ranked Singaporean subject. World-leading research in nanomaterials, batteries and semiconductors.',
+ igpNote:'H2 Chemistry + Mathematics recommended.',
+ employerTypes:['Engineering & manufacturing firms','Government agencies (infrastructure, defence, statutory boards)','Consulting engineering firms','Semiconductor & electronics companies'],
+ careers:['Materials scientist','Semiconductor process engineer','Battery researcher'],
+ dur:'4 years',award:'BEng (Hons)'},
+{u:'NTU',cat:'eng',n:'Mechanical Engineering',g10:'CCD/C',g90:'AAA/A',rp:50,in:422,qs:'#4',qsN:4,sal:4500,emp:87,
+ desc:'NTU Mechanical Engineering is ranked #4 globally (QS 2026). Covers thermofluids, solid mechanics, manufacturing and robotics.',
+ igpNote:'H2 Mathematics + Physics recommended.',
+ employerTypes:['Engineering & manufacturing firms','Government agencies (infrastructure, defence, statutory boards)','Consulting engineering firms','Semiconductor & electronics companies'],
+ careers:['Mechanical engineer','Manufacturing engineer','R&D engineer','Robotics engineer'],
+ dur:'4 years',award:'BEng (Hons)'},
+{u:'NTU',cat:'eng',n:'Process Engineering & Synthetic Chemistry',g10:'ABC/C',g90:'AAA/A',rp:60,in:9,qs:'Top 20',qsN:20,sal:4300,emp:90,
+ desc:'NEW from AY2025/26. Very small cohort. Bridges chemical engineering and synthetic chemistry for pharmaceutical manufacturing and green chemistry.',
+ igpNote:'H2 Chemistry essential. New course — no prior IGP.',
+ employerTypes:['Engineering & manufacturing firms','Government agencies (infrastructure, defence, statutory boards)','Consulting engineering firms','Semiconductor & electronics companies'],
+ careers:['Process chemist','Pharmaceutical engineer','Green chemistry researcher'],
+ dur:'4 years',award:'BEng (Hons)'},
+{u:'NTU',cat:'eng',n:'Robotics',g10:'BBC/B',g90:'AAA/A',rp:58.75,in:34,qs:'#4',qsN:4,sal:5000,emp:92,
+ desc:'NEW from AY2025/26. Dedicated robotics programme — robot kinematics, AI for robotics, control systems, computer vision. Singapore investing heavily in automation.',
+ igpNote:'H2 Mathematics + Physics recommended.',
+ employerTypes:['Engineering & manufacturing firms','Government agencies (infrastructure, defence, statutory boards)','Consulting engineering firms','Semiconductor & electronics companies'],
+ careers:['Robotics engineer','Automation engineer','Robot software developer'],
+ dur:'4 years',award:'BEng (Hons)'},
+{u:'NTU',cat:'biz',n:'Business',g10:'BBC/B',g90:'AAA/A',rp:58.75,in:732,qs:'Top 50',qsN:50,sal:4500,emp:87,
+ desc:'Nanyang Business School — top 50 globally (QS). 4-year programme with tracks in Finance, Accountancy, Marketing, Strategy, HR.',
+ igpNote:'Interview required. 732 intake places.',
+ employerTypes:['Banks and financial institutions','Management consulting firms','Multinational corporations (various sectors)','Government economic agencies'],
+ careers:['Banker','Management consultant','Marketing manager','Finance analyst'],
+ dur:'4 years',award:'BBA (Hons)'},
+{u:'NTU',cat:'biz',n:'Accountancy',g10:'BBC/B',g90:'AAA/A',rp:58.75,in:298,qs:'Top 50',qsN:50,sal:4350,emp:96,
+ desc:'NBS Accountancy — ICPAS accredited. Big 4 recruitment is extremely active from this programme.',
+ igpNote:'Interview required.',
+ employerTypes:['Banks and financial institutions','Management consulting firms','Multinational corporations (various sectors)','Government economic agencies'],
+ careers:['Auditor (Big 4)','Management accountant','Tax consultant','Financial controller'],
+ dur:'4 years',award:'BAcc (Hons)'},
+{u:'NTU',cat:'biz',n:'Applied Computing in Finance',g10:'AAC/C',g90:'AAA/A',rp:62.5,in:39,qs:'Top 50',qsN:50,sal:5500,emp:93,
+ desc:'Joint NBS/CCDS programme combining computing with finance — derivatives, risk, fintech. Highly targeted for quantitative finance roles.',
+ igpNote:'Interview required. H2 Mathematics essential.',
+ employerTypes:['Banks and financial institutions','Management consulting firms','Multinational corporations (various sectors)','Government economic agencies'],
+ careers:['Quantitative analyst','Fintech engineer','Algorithmic trader'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'sci',n:'Biological Sciences',g10:'AAB/C',g90:'AAA/A',rp:65,in:217,qs:'Top 30',qsN:30,sal:4000,emp:88,
+ desc:'Research-intensive programme covering molecular biology, genetics, microbiology and ecology. Interview-based.',
+ igpNote:'Interview required. H2 Biology + Chemistry essential.',
+ employerTypes:['Research institutions (A*STAR and affiliated centres)','Pharmaceutical & biotechnology companies','Government science & technology agencies','Universities (postgraduate/academic pathway)'],
+ careers:['Research scientist','Biotech scientist','Public health officer'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'sci',n:'Chemistry & Biological Chemistry',g10:'BCC/C',g90:'AAA/A',rp:55,in:170,qs:'Top 30',qsN:30,sal:4000,emp:88,
+ desc:'Covers organic, inorganic, physical and biological chemistry. Strong ties to pharmaceutical and specialty chemicals industry.',
+ igpNote:'H2 Chemistry essential.',
+ employerTypes:['Research institutions (A*STAR and affiliated centres)','Pharmaceutical & biotechnology companies','Government science & technology agencies','Universities (postgraduate/academic pathway)'],
+ careers:['Chemist','Pharmaceutical scientist','R&D researcher'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'med',n:'Chinese Medicine',g10:'ABC/B',g90:'AAA/A',rp:61.25,in:39,qs:'N/A',qsN:999,sal:3800,emp:88,
+ desc:'5-year concurrent degree with clinical training. Integrates biomedical sciences with TCM theory and practice.',
+ igpNote:'Interview required. H2 Biology recommended.',
+ employerTypes:['Public healthcare institutions (hospitals, polyclinics)','Private healthcare providers','Government health agencies','Pharmaceutical & healthcare companies'],
+ careers:['TCM physician','Integrative medicine practitioner','TCM researcher'],
+ dur:'5 years',award:'BSc (Hons) + concurrent clinical'},
+{u:'NTU',cat:'sci',n:'Environmental Earth Systems Science',g10:'AAB/B',g90:'AAA/A',rp:66.25,in:57,qs:'Top 50',qsN:50,sal:4200,emp:89,
+ desc:'Interdisciplinary programme combining earth sciences, climate science and environmental systems. Interview-based.',
+ igpNote:'Interview required.',
+ employerTypes:['Research institutions (A*STAR and affiliated centres)','Pharmaceutical & biotechnology companies','Government science & technology agencies','Universities (postgraduate/academic pathway)'],
+ careers:['Environmental scientist','Climate change analyst','Sustainability consultant'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'sci',n:'Mathematical Sciences',g10:'BCC/B',g90:'AAA/A',rp:56.25,in:135,qs:'Top 50',qsN:50,sal:4400,emp:89,
+ desc:'Pure and applied mathematics including statistics, operations research and financial mathematics. Strong base for quant finance and actuarial careers.',
+ igpNote:'H2 Mathematics essential.',
+ employerTypes:['Research institutions (A*STAR and affiliated centres)','Pharmaceutical & biotechnology companies','Government science & technology agencies','Universities (postgraduate/academic pathway)'],
+ careers:['Quantitative analyst','Actuary','Data scientist','Academic mathematician'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'sci',n:'Physics / Applied Physics',g10:'CCC/D',g90:'AAA/A',rp:51.25,in:65,qs:'Top 50',qsN:50,sal:4000,emp:87,
+ desc:'Covers classical and modern physics, quantum mechanics, photonics and semiconductor physics. Strong PhD pathway.',
+ igpNote:'H2 Physics + Mathematics essential.',
+ employerTypes:['Research institutions (A*STAR and affiliated centres)','Pharmaceutical & biotechnology companies','Government science & technology agencies','Universities (postgraduate/academic pathway)'],
+ careers:['Research physicist','Semiconductor engineer','Optical engineer'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'sci',n:'Double Major Programmes (Science)',g10:'AAB/B',g90:'AAA/A',rp:66.25,in:152,qs:'Top 30',qsN:30,sal:4500,emp:90,
+ desc:'NTU College of Science double major combinations including Biological Sciences & Chemistry, Chemistry & Mathematical Sciences, Physics & Mathematical Sciences.',
+ igpNote:'Interview required for most combinations.',
+ employerTypes:['Research institutions (A*STAR and affiliated centres)','Pharmaceutical & biotechnology companies','Government science & technology agencies','Universities (postgraduate/academic pathway)'],
+ careers:['Research scientist','Pharmaceutical scientist','Data scientist'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'soc',n:'Communication Studies',g10:'ABC/B',g90:'AAA/A',rp:61.25,in:154,qs:'#2',qsN:2,sal:4200,emp:90,
+ desc:'Wee Kim Wee School — ranked #2 globally in Communication & Media Studies (QS 2026). Only USC ranks higher. Covers journalism, PR, advertising and digital media.',
+ igpNote:'Interview required.',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Journalist','PR consultant','Digital marketer','Communications manager'],
+ dur:'4 years',award:'BCom (Hons)'},
+{u:'NTU',cat:'soc',n:'Economics',g10:'ABC/B',g90:'AAA/A',rp:61.25,in:109,qs:'Top 50',qsN:50,sal:4400,emp:90,
+ desc:'Rigorous programme in micro, macro, econometrics and game theory. Strong pathway to MPA at LKYSPP.',
+ igpNote:'H2 Mathematics essential.',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Economist','Policy analyst','Economic consultant','Financial analyst'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'soc',n:'Economics and Data Science',g10:'AAB/B',g90:'AAA/A',rp:66.25,in:49,qs:'Top 50',qsN:50,sal:5000,emp:92,
+ desc:'Combines rigorous economics with data science and machine learning. Strong demand from fintech, policy and consulting sectors.',
+ igpNote:'H2 Mathematics essential.',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Data economist','Quantitative analyst','Policy data scientist'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'soc',n:'Psychology',g10:'AAC/B',g90:'AAA/A',rp:63.75,in:105,qs:'Top 50',qsN:50,sal:3800,emp:88,
+ desc:'Covers cognitive, clinical, social and organisational psychology. Research-active department.',
+ igpNote:'',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Counsellor (postgrad required)','HR/I-O psychologist','Research psychologist'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'soc',n:'Public Policy & Global Affairs',g10:'AAB/B',g90:'AAA/A',rp:66.25,in:36,qs:'Top 30',qsN:30,sal:4500,emp:91,
+ desc:'Highly interdisciplinary programme covering policy analysis, international relations and governance. Small elite cohort.',
+ igpNote:'',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Policy analyst','Diplomat','International civil servant'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'soc',n:'Sociology',g10:'BBC/C',g90:'AAA/A',rp:57.5,in:84,qs:'Top 50',qsN:50,sal:3800,emp:87,
+ desc:'Covers social theory, research methods, social inequality and urban sociology. Gateway to social work, HR, policy and non-profit sectors.',
+ igpNote:'',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Social researcher','Policy analyst','HR specialist','Community developer'],
+ dur:'4 years',award:'BSocSci (Hons)'},
+{u:'NTU',cat:'soc',n:'Chinese',g10:'BBC/C',g90:'AAA/C',rp:57.5,in:73,qs:'Top 20',qsN:20,sal:3700,emp:86,
+ desc:'Covers Chinese language, literature, linguistics and cultural studies. Strong for China-facing careers, translation and education.',
+ igpNote:'Interview required.',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Chinese language teacher','Translator','China business liaison'],
+ dur:'4 years',award:'BA (Hons)'},
+{u:'NTU',cat:'soc',n:'English',g10:'BBC/C',g90:'AAA/A',rp:57.5,in:74,qs:'Top 20',qsN:20,sal:3700,emp:86,
+ desc:'Covers English literature, linguistics, rhetoric and creative writing. Gateway to publishing, communications, education and creative industries.',
+ igpNote:'Interview required.',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Editor','Journalist','English teacher','Content writer'],
+ dur:'4 years',award:'BA (Hons)'},
+{u:'NTU',cat:'soc',n:'History',g10:'BCC/B',g90:'AAB/C',rp:56.25,in:72,qs:'Top 50',qsN:50,sal:3700,emp:85,
+ desc:'Covers Singapore, Southeast Asian and world history. Research-focused with strong archival training.',
+ igpNote:'Interview required.',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Heritage officer','Archivist','History teacher','Museum curator'],
+ dur:'4 years',award:'BA (Hons)'},
+{u:'NTU',cat:'soc',n:'Linguistics & Multilingual Studies',g10:'BBC/C',g90:'AAA/A',rp:57.5,in:54,qs:'Top 30',qsN:30,sal:3700,emp:85,
+ desc:'Covers linguistic theory, multilingualism, sociolinguistics and discourse analysis. Strong for translation and language technology roles.',
+ igpNote:'Interview required.',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Computational linguist','Language teacher','Translator'],
+ dur:'4 years',award:'BA (Hons)'},
+{u:'NTU',cat:'soc',n:'Philosophy',g10:'BBC/C',g90:'AAB/C',rp:57.5,in:32,qs:'Top 50',qsN:50,sal:3700,emp:84,
+ desc:'Covers ethics, logic, metaphysics and philosophy of mind. Small cohort. Strong for law, policy, AI ethics and consulting via postgraduate education.',
+ igpNote:'Interview required.',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Policy analyst','AI ethics researcher','Lawyer (via postgrad)'],
+ dur:'4 years',award:'BA (Hons)'},
+{u:'NTU',cat:'soc',n:'Philosophy, Politics & Economics',g10:'AAB/B',g90:'AAA/A',rp:66.25,in:14,qs:'Top 30',qsN:30,sal:4500,emp:90,
+ desc:'NTU version of the famous interdisciplinary PPE. Extremely small cohort. Strong for public service scholarship and policy careers.',
+ igpNote:'',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Policy analyst','Diplomat','Management consultant'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'soc',n:'SOH Double Major Programmes',g10:'AAA/C',g90:'AAA/A',rp:67.5,in:39,qs:'Top 30',qsN:30,sal:4000,emp:88,
+ desc:'School of Humanities double major combinations (e.g. English & History, Chinese & Linguistics). Interview required.',
+ igpNote:'Interview required.',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Educator','Heritage specialist','Translator','Policy officer'],
+ dur:'4 years',award:'BA (Hons)'},
+{u:'NTU',cat:'soc',n:'SSS Double Major Programmes',g10:'AAA/C',g90:'AAA/A',rp:67.5,in:19,qs:'Top 30',qsN:30,sal:4200,emp:89,
+ desc:'School of Social Sciences double major combinations (e.g. Economics & Psychology, Sociology & Economics). Very small cohort.',
+ igpNote:'',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Social researcher','Economist','Policy analyst'],
+ dur:'4 years',award:'BSocSci / BSc (Hons)'},
+{u:'NTU',cat:'arts',n:'Art, Design & Media',g10:'CCC/C',g90:'AAA/A',rp:52.5,in:125,qs:'Top 50',qsN:50,sal:3500,emp:86,
+ desc:'ADM offers tracks in visual communication, product design, animation and interactive media. Portfolio required.',
+ igpNote:'Portfolio + interview required.',
+ employerTypes:['Design & architecture practices','Government planning & built-environment agencies','Property development firms','Creative/media studios'],
+ careers:['Graphic designer','UX/UI designer','Animator','Art director'],
+ dur:'4 years',award:'BFA (Hons)'},
+{u:'NTU',cat:'soc',n:'Arts (Academic Discipline & Education)',g10:'BCC/B',g90:'AAA/A',rp:56.25,in:51,qs:'N/A',qsN:999,sal:3700,emp:100,
+ desc:'NIE teacher training programme for arts disciplines. 100% employment rate in GES 2025. Graduates teach in MOE secondary schools.',
+ igpNote:'Interview required.',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Secondary school teacher (arts/humanities)','Head of department'],
+ dur:'4 years',award:'BA/BSocSci (Hons)'},
+{u:'NTU',cat:'sci',n:'Science (Academic Discipline & Education)',g10:'BBC/C',g90:'AAA/A',rp:57.5,in:26,qs:'N/A',qsN:999,sal:3700,emp:100,
+ desc:'NIE teacher training programme for science disciplines. 100% employment rate. Graduates teach in MOE secondary schools and JCs.',
+ igpNote:'Interview required.',
+ employerTypes:['Research institutions (A*STAR and affiliated centres)','Pharmaceutical & biotechnology companies','Government science & technology agencies','Universities (postgraduate/academic pathway)'],
+ careers:['Science/mathematics teacher','Head of department'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'NTU',cat:'soc',n:'Sport Science & Management',g10:'BCC/D',g90:'AAB/B',rp:53.75,in:72,qs:'N/A',qsN:999,sal:3500,emp:88,
+ desc:'NIE programme combining sports science, coaching theory, and sports management. Singapore\'s SportSG drives demand.',
+ igpNote:'Interview required.',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Sports development officer','Performance analyst','Physical educator'],
+ dur:'4 years',award:'BSc (Hons)'},
+
+{u:'SMU',cat:'law',n:'Law (LLB)',g10:'AAA/A',g90:'AAA/A',rp:70,in:182,qs:'Top 50',qsN:50,sal:5600,emp:95,
+ desc:'SMU School of Law offers an innovative American-model LLB with strong dispute resolution, tech law and corporate law tracks. Singapore\'s second law school.',
+ igpNote:'Interview required.',
+ employerTypes:['Law firms (various practice areas)','Government legal service','In-house legal departments (banks, corporations)'],
+ careers:['Advocate & solicitor','Arbitration specialist','In-house counsel','Legal tech specialist'],
+ dur:'4 years',award:'LLB (Hons)'},
+{u:'SMU',cat:'comp',n:'Computer Science',g10:'AAB/B',g90:'AAA/A',rp:66.25,in:135,qs:'Top 100',qsN:80,sal:6000,emp:88,
+ desc:'School of Computing & Information Systems — smaller cohort than NUS/NTU with higher industry engagement. Median grad salary of $5,800 (GES 2025).',
+ igpNote:'H2 Mathematics recommended.',
+ employerTypes:['Technology companies (software, cloud, e-commerce)','Financial institutions (technology & analytics roles)','Government technology agencies','Consulting firms (technology practice)','Startups'],
+ careers:['Software engineer','Data scientist','Product manager','Technology consultant'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'SMU',cat:'law',n:'Computing & Law',g10:'ABB/A',g90:'AAA/A',rp:65,in:30,qs:'Top 50',qsN:50,sal:6000,emp:95,
+ desc:'SMU\'s pioneering double degree combining full CS and full Law curricula over 5 years. Positions graduates for legal tech, data privacy law, AI governance.',
+ igpNote:'Interview required. H2 Mathematics and strong writing skills required.',
+ employerTypes:['Law firms (various practice areas)','Government legal service','In-house legal departments (banks, corporations)'],
+ careers:['Legal tech lawyer','Data privacy counsel','AI governance specialist'],
+ dur:'5 years',award:'LLB + BSc (Hons)'},
+{u:'SMU',cat:'biz',n:'Business Management',g10:'ABB/C',g90:'AAA/A',rp:62.5,in:980,qs:'Top 60',qsN:60,sal:4600,emp:92,
+ desc:'Lee Kong Chian School of Business — Harvard case study pedagogy. Ranked top 60 globally for Business. Mandatory internships for all undergrads.',
+ igpNote:'Interview required.',
+ employerTypes:['Banks and financial institutions','Management consulting firms','Multinational corporations (various sectors)','Government economic agencies'],
+ careers:['Management consultant','Investment analyst','Marketing manager','Entrepreneur'],
+ dur:'4 years',award:'BBM (Hons)'},
+{u:'SMU',cat:'biz',n:'Economics',g10:'BBB/C',g90:'AAA/A',rp:60,in:217,qs:'Top 100',qsN:80,sal:4200,emp:90,
+ desc:'School of Economics. Rigorous quantitative economics with strong policy analysis focus. Compulsory industry attachment.',
+ igpNote:'H2 Mathematics recommended.',
+ employerTypes:['Banks and financial institutions','Management consulting firms','Multinational corporations (various sectors)','Government economic agencies'],
+ careers:['Policy economist','Economic consultant','Financial analyst'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'SMU',cat:'biz',n:'Accountancy',g10:'BBB/C',g90:'AAA/A',rp:60,in:268,qs:'Top 50',qsN:50,sal:4000,emp:93,
+ desc:'Standalone accountancy degree (rare in Singapore). ICPAS accredited. Big 4 firms recruit intensively.',
+ igpNote:'',
+ employerTypes:['Banks and financial institutions','Management consulting firms','Multinational corporations (various sectors)','Government economic agencies'],
+ careers:['Auditor','Tax consultant','Financial controller','Management accountant'],
+ dur:'4 years',award:'BAcc (Hons)'},
+{u:'SMU',cat:'soc',n:'Social Sciences',g10:'BBB/C',g90:'AAA/A',rp:60,in:216,qs:'Top 100',qsN:80,sal:3800,emp:88,
+ desc:'School of Social Sciences covering Political Science, Sociology, and Psychology (declared after Year 1). Compulsory internship.',
+ igpNote:'Interview required (SMU interviews all shortlisted applicants).',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Policy analyst','Social researcher','HR specialist'],
+ dur:'4 years',award:'BSocSci (Hons)'},
+{u:'SMU',cat:'comp',n:'Information Systems Management',g10:'BBC/C',g90:'AAA/B',rp:57.5,in:406,qs:'Top 100',qsN:80,sal:4400,emp:91,
+ desc:'Covers enterprise IT, business analytics, cybersecurity, digital transformation and ERP systems. All students complete industry internships.',
+ igpNote:'Interview required (SMU interviews all shortlisted applicants).',
+ employerTypes:['Technology companies (software, cloud, e-commerce)','Financial institutions (technology & analytics roles)','Government technology agencies','Consulting firms (technology practice)','Startups'],
+ careers:['IT consultant','Business analyst','Systems analyst','Digital transformation manager'],
+ dur:'4 years',award:'BSc (Hons)'},
+{u:'SMU',cat:'comp',n:'Software Engineering (WSDeg)',g10:'BBC/B',g90:'AAA/C',rp:58.75,in:89,qs:'Top 100',qsN:80,sal:4500,emp:92,
+ desc:'Work-study degree — students alternate between university semesters and industry work terms. Highly practical programme.',
+ igpNote:'Interview required (SMU interviews all shortlisted applicants). Includes mandatory industry stints.',
+ employerTypes:['Technology companies (software, cloud, e-commerce)','Financial institutions (technology & analytics roles)','Government technology agencies','Consulting firms (technology practice)','Startups'],
+ careers:['Software engineer','DevOps engineer','Full-stack developer'],
+ dur:'4 years (work-study)',award:'BSc (Hons)'},
+{u:'SMU',cat:'soc',n:'Integrative Studies (CIS)',g10:'ABB/A',g90:'AAA/A',rp:65,in:71,qs:'N/A',qsN:999,sal:4500,emp:90,
+ desc:'College of Integrative Studies — highly flexible, student-designed curriculum. Students declare a major after broad exposure. Interview-based.',
+ igpNote:'Interview required.',
+ employerTypes:['Government ministries & statutory boards','Media & communications organisations','Research & policy institutions','Education institutions'],
+ careers:['Varies by major declared — all fields'],
+ dur:'4 years',award:'BA / BSc / BBM (Hons)'},
+
+// ── DOUBLE MAJOR PROGRAMMES ──────────────────────────────────────────────
+// NUS: sourced from NUS Office of Admissions double major programme list (13 CHS combinations).
+// NTU: sourced from NTU College of HASS / interdisciplinary double major listings.
+// Subject prerequisites shown are NUS/NTU's own stated requirements for these specific combinations.
+{u:'NUS',cat:'dblmajor',n:'Economics with Business Analytics',g10:'AAB/B',g90:'AAA/A',rp:66.25,in:null,qs:'Top 10',qsN:10,sal:5500,emp:92,
+ desc:'Double major combining rigorous economics with data-driven business analytics. Requires Year 12/H2-level pass in Mathematics. Popular pathway into quant-heavy roles in banking and consulting.',
+ igpNote:'Requires H2 pass in Mathematics (NUS stated prerequisite for this combination).',
+ employerTypes:['Varies by combined disciplines — see individual majors above for typical sectors'],
+ careers:['Quantitative economist','Business analyst','Data-driven policy researcher'],
+ dur:'4 years',award:'BSc (Double Major)'},
+{u:'NUS',cat:'dblmajor',n:'Economics with Management',g10:'ABB/C',g90:'AAA/A',rp:62.5,in:null,qs:'Top 10',qsN:10,sal:5000,emp:91,
+ desc:'Combines economic theory with management practice — strategy, organisational behaviour and finance. Requires H2 Mathematics.',
+ igpNote:'Requires H2 pass in Mathematics (NUS stated prerequisite for this combination).',
+ employerTypes:['Varies by combined disciplines — see individual majors above for typical sectors'],
+ careers:['Management consultant','Strategy analyst','Corporate economist'],
+ dur:'4 years',award:'BSc (Double Major)'},
+{u:'NUS',cat:'dblmajor',n:'Psychology with Management',g10:'ABB/C',g90:'AAA/A',rp:62.5,in:null,qs:'Top 10',qsN:10,sal:4600,emp:89,
+ desc:'Combines behavioural science with organisational management — useful for HR strategy, consumer insight and people analytics roles. Requires H2 Mathematics.',
+ igpNote:'Requires H2 pass in Mathematics (NUS stated prerequisite for this combination).',
+ employerTypes:['Varies by combined disciplines — see individual majors above for typical sectors'],
+ careers:['People analytics specialist','HR strategist','Consumer researcher'],
+ dur:'4 years',award:'BSc (Double Major)'},
+{u:'NUS',cat:'dblmajor',n:'Computer Engineering with Innovation & Design',g10:'AAA/B',g90:'AAA/A',rp:68.75,in:null,qs:'#4',qsN:4,sal:5800,emp:93,
+ desc:'Combines computer engineering with design thinking and innovation methodology. Requires H2 Mathematics and Physics or Chemistry.',
+ igpNote:'Requires H2 Mathematics and (Physics or Chemistry) — NUS stated prerequisite.',
+ employerTypes:['Varies by combined disciplines — see individual majors above for typical sectors'],
+ careers:['Product design engineer','Hardware innovation lead','R&D engineer'],
+ dur:'4 years',award:'BEng (Double Major)'},
+{u:'NUS',cat:'dblmajor',n:'Engineering with Management',g10:'ABB/C',g90:'AAA/A',rp:62.5,in:null,qs:'#8',qsN:8,sal:5200,emp:91,
+ desc:'Combines core engineering training with business management, aimed at students who want technical grounding plus leadership/management skills. Requires H2 Mathematics.',
+ igpNote:'Requires H2 pass in Mathematics (NUS stated prerequisite for this combination).',
+ employerTypes:['Varies by combined disciplines — see individual majors above for typical sectors'],
+ careers:['Technical project manager','Operations consultant','Engineering manager'],
+ dur:'4 years',award:'BEng (Double Major)'},
+{u:'NTU',cat:'dblmajor',n:'Economics and Psychology',g10:'AAB/B',g90:'AAA/A',rp:66.25,in:null,qs:'Top 30',qsN:30,sal:4600,emp:89,
+ desc:'NTU School of Social Sciences double major, equal weighting between both disciplines with an interdisciplinary Final Year Project option. Both majors appear on the same degree certificate.',
+ igpNote:'Interview may be required depending on cohort. Both majors weighted equally.',
+ employerTypes:['Varies by combined disciplines — see individual majors above for typical sectors'],
+ careers:['Behavioural economist','People analytics specialist','Policy researcher'],
+ dur:'4 years',award:'BSocSci (Double Major)'},
+{u:'NTU',cat:'dblmajor',n:'English and History',g10:'ABB/A',g90:'AAA/A',rp:65,in:null,qs:'Top 30',qsN:30,sal:3800,emp:86,
+ desc:'NTU School of Humanities double major. Both English Literature and History are read with equal weighting over 4 years, with an interdisciplinary FYP option.',
+ igpNote:'Both majors weighted equally on the same degree certificate.',
+ employerTypes:['Varies by combined disciplines — see individual majors above for typical sectors'],
+ careers:['Educator','Heritage specialist','Editor/writer'],
+ dur:'4 years',award:'BA (Double Major)'},
+];
+
+let mode='al';
+let h2S=[];
+let hlS=[{id:1,n:'',g:''},{id:2,n:'',g:''},{id:3,n:'',g:''}];
+let slS=[{id:4,n:'',g:''},{id:5,n:'',g:''},{id:6,n:'',g:''}];
+let lastRP=null,lastIB=null;
+let curFilter='SG';
+let curSort='closest';
+let activeCats=new Set(Object.keys(CATS));
+let searchQuery='';
+let compareMode=false;
+let compareSet=new Set();
+let planFieldsRendered=false;
+let selectedPlanField=null;
+let userSubjects=[];
+let userH3=null;
+
+// Keyword-based subject requirement checks per category (lightweight heuristic)
+const SUBJ_REQ={
+  comp:['math'],eng:['math','physic'],
+  med:['biology','chemistry'],
+  sci:['math','chemistry','physic','biology'],
+};
+function checkPrereq(course){
+  const req=SUBJ_REQ[course.cat];
+  if(!req) return null;
+  const names=userSubjects.map(s=>s.toLowerCase());
+  const hasMath=names.some(n=>n.includes('math'));
+  const hasPhys=names.some(n=>n.includes('physic'));
+  const hasChem=names.some(n=>n.includes('chem'));
+  const hasBio=names.some(n=>n.includes('bio'));
+  if(course.cat==='comp') return hasMath?{ok:true,msg:'H2 Mathematics ✓ matches typical prerequisite'}:{ok:false,msg:'No H2 Mathematics detected — most computing courses expect it'};
+  if(course.cat==='eng') return (hasMath&&hasPhys)?{ok:true,msg:'H2 Maths + Physics ✓ matches typical prerequisite'}:{ok:false,msg:'H2 Mathematics + Physics recommended — one or both not detected'};
+  if(course.cat==='med') return (hasBio&&hasChem)?{ok:true,msg:'H2 Biology + Chemistry ✓ matches typical prerequisite'}:{ok:false,msg:'H2 Biology + Chemistry recommended — one or both not detected'};
+  if(course.cat==='sci') return (hasMath||hasChem||hasPhys||hasBio)?{ok:true,msg:'Relevant science/maths H2 subject detected'}:{ok:false,msg:'No matching science H2 subject detected — check specific course requirements'};
+  return null;
+}
+
+function setMode(m,btn){
+  mode=m;
+  document.querySelectorAll('.mode-btn').forEach(b=>b.classList.remove('act'));
+  btn.classList.add('act');
+  document.getElementById('alMode').classList.toggle('hidden',m!=='al');
+  document.getElementById('ibMode').classList.toggle('hidden',m!=='ib');
+  document.getElementById('planMode').classList.toggle('hidden',m!=='plan');
+  document.getElementById('results').style.display='none';
+  if(m==='plan'&&!planFieldsRendered){ renderPlanFields(); planFieldsRendered=true; }
+}
+
+function addH2(n='',g=''){h2S.push({id:Date.now()+Math.random(),n,g});renderH2();}
+function renderH2(){
+  const el=document.getElementById('h2Grid');el.innerHTML='';
+  h2S.forEach(s=>{
+    const r=document.createElement('div');r.className='srow';
+    r.innerHTML=`<select onchange="upH2(${s.id},'n',this.value)">
+        <option value="">Choose subject…</option>${H2_SUBJECTS.map(subj=>`<option${s.n===subj?' selected':''}>${subj}</option>`).join('')}
+      </select>
+      <div class="lvlbadge">H2</div>
+      <select onchange="upH2(${s.id},'g',this.value)">
+        <option value="">Grade</option>${['A','B','C','D','E','S','U'].map(g=>`<option${s.g===g?' selected':''}>${g}</option>`).join('')}
+      </select>
+      <button class="delbtn" onclick="rmH2(${s.id})" aria-label="Remove ${s.n||'this subject'}">×</button>`;
+    el.appendChild(r);
+  });
+}
+function upH2(id,f,v){const s=h2S.find(x=>x.id===id);if(s)s[f]=v;}
+function rmH2(id){h2S=h2S.filter(x=>x.id!==id);renderH2();}
+
+function calcAL(){
+  const se=(id,m)=>{const e=document.getElementById(id);e.textContent=m;e.style.display=m?'block':'none';};
+  se('alErr','');
+  const vH2=h2S.filter(s=>s.g&&s.n.trim());
+  if(vH2.length<3){se('alErr','Enter at least 3 H2 subjects with grades.');return;}
+  const gp=document.getElementById('gpGrade').value;
+  if(!gp){se('alErr','Select your General Paper (GP) grade.');return;}
+  const sh2=[...vH2].sort((a,b)=>H2P[b.g]-H2P[a.g]);
+  const t3=sh2.slice(0,3);
+  const gpp=H1P[gp];
+  const h2r=t3.reduce((s,x)=>s+H2P[x.g],0);
+  const base=h2r+gpp;
+  const h1v=document.getElementById('h1Grade').value;
+  const mtlv=document.getElementById('mtlGrade').value;
+  const h1p=h1v?H1P[h1v]:null;
+  const mtp=mtlv?H1P[mtlv]:null;
+  let best=base,lbl='3 H2 + GP',mx=70,sub='base score';
+  const try_=(raw,l,m,s)=>{const r=raw/m*70;if(r>best){best=r;lbl=l;mx=m;sub=s;}};
+  if(h1p)try_(h2r+gpp+h1p,'3 H2 + GP + H1',80,'rebased ÷80×70');
+  if(mtp)try_(h2r+gpp+mtp,'3 H2 + GP + MTL',80,'rebased ÷80×70');
+  if(h1p&&mtp)try_(h2r+gpp+h1p+mtp,'3 H2 + GP + H1 + MTL',90,'rebased ÷90×70');
+  if(sh2.length>=4){
+    const h2h1=H2P[sh2[3].g]/2;
+    try_(h2r+gpp+h2h1,'3 H2 + GP + 4th H2 (as H1)',80,'4th H2 halved, ÷80×70');
+    if(mtp)try_(h2r+gpp+h2h1+mtp,'3 H2 + GP + 4th H2 + MTL',90,'÷90×70');
+  }
+  const rp=Math.round(best*100)/100;
+  lastRP=rp;lastIB=null;
+  userSubjects=vH2.map(s=>s.n);
+  const h3Subj=document.getElementById('h3Subject').value;
+  const h3Grd=document.getElementById('h3Grade').value;
+  userH3=(h3Subj&&h3Grd)?{subject:h3Subj,grade:h3Grd}:null;
+  document.getElementById('scoLabel').textContent='Rank Points (RP70)';
+  document.getElementById('scoNum').innerHTML=rp.toFixed(2)+'<sup>/70</sup>';
+  document.getElementById('scoMeta').textContent='New 70-point system · AY2026';
+  document.getElementById('stickyRpNum').textContent=rp.toFixed(2);
+  document.getElementById('stickyRpLbl').textContent='RP70';
+  updateMatchBanner(rp);
+  document.getElementById('scoStats').innerHTML=`
+    <div class="sco-stat"><div class="ss-l">Base RP</div><div class="ss-v">${base.toFixed(2)}</div><div class="ss-s">3 H2 + GP only</div></div>
+    <div class="sco-stat"><div class="ss-l">Scenario</div><div class="ss-v" style="font-size:.85rem;font-family:'Inter',sans-serif;color:rgba(255,255,255,.45);margin-top:5px">${lbl}</div><div class="ss-s">${sub}</div></div>
+    <div class="sco-stat"><div class="ss-l">IB equiv. est.</div><div class="ss-v">${rpToIB(rp)}</div><div class="ss-s">approximate</div></div>`;
+  let bk='<table class="bktable">';
+  t3.forEach(s=>{bk+=`<tr><td>${s.n} (H2 · ${s.g})</td><td>${H2P[s.g]} pts</td></tr>`;});
+  bk+=`<tr><td>General Paper (${gp})</td><td>${gpp} pts</td></tr>`;
+  if(lbl.includes('H1')&&!lbl.includes('4th')&&h1v) bk+=`<tr><td>H1 contrasting (${h1v}) ✓</td><td>${h1p} pts</td></tr>`;
+  if(lbl.includes('MTL')&&mtlv) bk+=`<tr><td>MTL (${mtlv}) ✓</td><td>${mtp} pts</td></tr>`;
+  if(lbl.includes('4th')&&sh2[3]) bk+=`<tr><td>${sh2[3].n} (4th H2→H1 · ${sh2[3].g})</td><td>${H2P[sh2[3].g]/2} pts</td></tr>`;
+  if(mx>70) bk+=`<tr><td><strong>Rebased (÷${mx}×70)</strong></td><td><strong>${rp.toFixed(2)} RP</strong></td></tr>`;
+  bk+='</table>';
+  document.getElementById('bkArea').innerHTML=bk;
+  document.getElementById('bkTog').textContent='Show calculation breakdown';
+  document.getElementById('bkArea').style.display='none';
+  renderCatLegend();
+  buildFilters('al');
+  renderResults('al',rp);
+  document.getElementById('results').style.display='block';
+  document.getElementById('whatifPanel').classList.remove('open');
+  document.getElementById('whatifIcon').classList.remove('open');
+  document.getElementById('disclaim').innerHTML=`IGP data: official AY2025/26 NUS/NTU/SMU publications. The 10th-percentile profile is not the lowest admitted score — roughly 10% of admitted students had results below it. Being within the published range does not guarantee admission.<br>
+    <a href="https://www.nus.edu.sg/oam/admissions/indicative-grade-profile" target="_blank">NUS IGP</a> · <a href="https://www.ntu.edu.sg/admissions/undergraduate/indicative-grade-profile" target="_blank">NTU IGP</a> · <a href="https://admissions.smu.edu.sg" target="_blank">SMU IGP</a> · <a href="https://www.topuniversities.com/subject-rankings" target="_blank">QS Subject Rankings 2026</a>`;
+  setTimeout(()=>document.getElementById('results').scrollIntoView({behavior:'smooth',block:'start'}),50);
+}
+
+function renderIBG(arr,gid){
+  const el=document.getElementById(gid);el.innerHTML='';
+  const isHL=gid==='hlGrid';
+  const optionsHtml=IB_SUBJECT_GROUPS.map(g=>`<optgroup label="${g.group}">${g.subjects.map(s=>`<option>${s}</option>`).join('')}</optgroup>`).join('');
+  arr.forEach(s=>{
+    const r=document.createElement('div');r.className='ibrow';
+    r.innerHTML=`<select onchange="upIB(${s.id},'n',this.value,'${gid}')">
+        <option value="">Choose subject…</option>${optionsHtml}
+      </select>
+      <div class="lvlbadge">${isHL?'HL':'SL'}</div>
+      <select onchange="upIB(${s.id},'g',this.value,'${gid}');updateIBTotals()">
+        <option value="">Grade</option>${[7,6,5,4,3,2,1].map(g=>`<option${s.g==g?' selected':''}>${g}</option>`).join('')}
+      </select>
+      <div style="width:36px"></div>`;
+    // Restore selected subject after building options (since option list is shared/rebuilt each render)
+    if(s.n){ const sel=r.querySelector('select'); sel.value=s.n; }
+    el.appendChild(r);
+  });
+}
+function upIB(id,f,v,gid){const arr=gid==='hlGrid'?hlS:slS;const s=arr.find(x=>x.id===id);if(s){s[f]=v;updateIBTotals();}}
+function updateIBTotals(){
+  const sp=hlS.reduce((t,s)=>t+parseInt(s.g||0),0)+slS.reduce((t,s)=>t+parseInt(s.g||0),0);
+  const allD=hlS.every(s=>s.g!=='')&&slS.every(s=>s.g!=='');
+  document.getElementById('ibSubPts').textContent=allD?sp+' / 42':'—';
+  const tok=document.getElementById('tokGrade').value,ee=document.getElementById('eeGrade').value;
+  const b=tokBonus(tok,ee);
+  document.getElementById('ibBonus').textContent=b!==null?'+'+b+' / 3':'—';
+}
+function tokBonus(tok,ee){
+  if(!tok||!ee) return null;
+  if(tok==='E'||ee==='E') return 0;
+  const m={A:3,B:2,C:1,D:0};
+  const s=(m[tok]||0)+(m[ee]||0);
+  return s>=5?3:s>=3?2:s>=2?1:0;
+}
+function calcIB(){
+  const se=m=>{const e=document.getElementById('ibErr');e.textContent=m;e.style.display=m?'block':'none';};
+  se('');
+  if(!hlS.every(s=>s.g)){se('Enter grades for all 3 HL subjects.');return;}
+  if(!slS.every(s=>s.g)){se('Enter grades for all 3 SL subjects.');return;}
+  const tok=document.getElementById('tokGrade').value,ee=document.getElementById('eeGrade').value;
+  const sp=hlS.reduce((t,s)=>t+parseInt(s.g),0)+slS.reduce((t,s)=>t+parseInt(s.g),0);
+  const b=tokBonus(tok,ee)??0;
+  const tot=sp+b;
+  lastIB=tot;lastRP=null;
+  userSubjects=[...hlS.map(s=>s.n),...slS.map(s=>s.n)];
+  const fail=tok==='E'||ee==='E';
+  document.getElementById('scoLabel').textContent='IB Diploma Score';
+  document.getElementById('scoNum').innerHTML=tot+'<sup>/45</sup>';
+  document.getElementById('scoMeta').textContent=fail?'⚠️ E in TOK/EE = diploma fail':'IB Diploma · International Baccalaureate';
+  document.getElementById('stickyRpNum').textContent=tot;
+  document.getElementById('stickyRpLbl').textContent='IB Score';
+  updateMatchBanner(ibToRP(tot));
+  document.getElementById('scoStats').innerHTML=`
+    <div class="sco-stat"><div class="ss-l">Subject pts</div><div class="ss-v">${sp}</div><div class="ss-s">out of 42</div></div>
+    <div class="sco-stat"><div class="ss-l">TOK+EE bonus</div><div class="ss-v">+${b}</div><div class="ss-s">out of 3</div></div>
+    <div class="sco-stat"><div class="ss-l">HL average</div><div class="ss-v">${(hlS.reduce((t,s)=>t+parseInt(s.g),0)/3).toFixed(1)}</div><div class="ss-s">out of 7</div></div>`;
+  let bk='<table class="bktable">';
+  hlS.forEach(s=>{bk+=`<tr><td>${s.n||'(unnamed)'} HL</td><td>${s.g} pts</td></tr>`;});
+  slS.forEach(s=>{bk+=`<tr><td>${s.n||'(unnamed)'} SL</td><td>${s.g} pts</td></tr>`;});
+  if(tok) bk+=`<tr><td>TOK (${tok}) + EE (${ee||'?'})</td><td>+${b} pts</td></tr>`;
+  bk+=`<tr><td><strong>Total</strong></td><td><strong>${tot}/45</strong></td></tr></table>`;
+  if(fail) bk+='<div style="font-size:12px;color:var(--red);background:var(--red-a);padding:8px 10px;border-radius:var(--r);margin-top:8px">⚠️ E in TOK or EE = automatic diploma failure regardless of total score.</div>';
+  document.getElementById('bkArea').innerHTML=bk;
+  document.getElementById('bkTog').textContent='Show calculation breakdown';
+  document.getElementById('bkArea').style.display='none';
+  renderCatLegend();
+  buildFilters('ib');
+  renderResults('ib',tot);
+  document.getElementById('results').style.display='block';
+  document.getElementById('whatifPanel').classList.remove('open');
+  document.getElementById('whatifIcon').classList.remove('open');
+  document.getElementById('disclaim').innerHTML='SG entry shown as approximate IB equivalents. Always verify on each university\'s official admissions page.';
+  setTimeout(()=>document.getElementById('results').scrollIntoView({behavior:'smooth',block:'start'}),50);
+}
+
+function rpToIB(rp){
+  if(rp>=70) return '43–45'; if(rp>=68.75) return '41–43'; if(rp>=67.5) return '40–41';
+  if(rp>=65) return '38–40'; if(rp>=62.5) return '37–38'; if(rp>=60) return '35–37';
+  if(rp>=57.5) return '33–35'; if(rp>=55) return '31–33'; if(rp>=52.5) return '29–31';
+  if(rp>=50) return '28–30'; return '≤28';
+}
+function ibToRP(ib){
+  if(ib>=43) return 70; if(ib>=41) return 68.75; if(ib>=40) return 67.5;
+  if(ib>=38) return 65; if(ib>=37) return 62.5; if(ib>=35) return 60;
+  if(ib>=33) return 57.5; if(ib>=31) return 55; if(ib>=29) return 52.5;
+  if(ib>=28) return 50; return 45;
+}
+
+function renderCatLegend(){
+  const el=document.getElementById('catLegend');
+  el.innerHTML=Object.entries(CATS).map(([k,v])=>`
+    <div class="cat-chip" onclick="toggleCat('${k}')" style="background:${activeCats.has(k)?v.bg:'var(--s2)'};border-color:${activeCats.has(k)?v.color:'transparent'};color:${activeCats.has(k)?v.color:'var(--ink3)'}">
+      <span class="dot" style="background:${v.color}"></span>${v.label}
+    </div>`).join('');
+}
+function toggleCat(k){
+  if(activeCats.has(k)) activeCats.delete(k); else activeCats.add(k);
+  renderCatLegend();
+  const score=mode==='ib'?lastIB:lastRP;
+  renderResults(mode,score);
+}
+
+function buildFilters(m){
+  const bar=document.getElementById('filterBar');
+  const btns=[{f:'SG',l:'🇸🇬 Singapore'},{f:'NUS',l:'NUS'},{f:'NTU',l:'NTU'},{f:'SMU',l:'SMU'},{f:'sep'},{f:'within',l:'Within/above range only'}];
+  bar.innerHTML=btns.map(b=>b.f==='sep'?'<div class="fsep"></div>':`<button class="fbtn${b.f===curFilter?' act':''}" onclick="setF('${b.f}',this,'${m}')">${b.l}</button>`).join('');
+}
+function setF(f,btn,m){
+  curFilter=f;
+  document.querySelectorAll('.fbtn').forEach(b=>b.classList.remove('act'));
+  btn.classList.add('act');
+  renderResults(m,m==='ib'?lastIB:lastRP);
+}
+
+// Continuous likelihood shading based on where the user's score falls within
+// THIS course's own real 10th–90th percentile IGP band (not a fixed 3-tier label).
+// - At/above ~15th percentile of the range: green, darker = further above (more likely)
+// - Between 10th–15th percentile: held at the same "borderline" shade (per spec)
+// - Below 10th percentile: red, darker = further below (more unlikely)
+// Returns a NEUTRAL position indicator comparing the entered score to a course's published
+// 10th and 90th percentile IGP reference points. This intentionally does NOT estimate a
+// percentile, does NOT interpolate between the two published points, and does NOT imply
+// admission probability. It only states where the entered score sits relative to two
+// specific published historical reference values.
+//
+// Four states only:
+//   'above'   — at/above the published 90th-percentile profile
+//   'within'  — between the published 10th- and 90th-percentile profiles (inclusive of 10th)
+//   'near'    — a small, explicitly-bounded margin below the published 10th-percentile profile
+//   'below'   — further below the published 10th-percentile profile than the 'near' margin
+//
+// The margin for 'near' is fixed at 2 RP (not a percentile estimate) — chosen only so that a
+// score just barely under the published reference isn't grouped with scores far below it.
+// Returns a NEUTRAL position indicator comparing the entered score to a course's published
+// 10th and 90th percentile IGP reference points. This intentionally does NOT estimate a
+// percentile, does NOT interpolate between the two published points, and does NOT imply
+// admission probability. It only states where the entered score sits relative to two
+// specific published historical reference values.
+//
+// Five states:
+//   'above'      — at/above the published 90th-percentile profile
+//   'within'     — comfortably between the two published reference points
+//   'at-lower'   — at or just above the published 10th-percentile profile itself (within a
+//                  small fixed margin), distinct from 'within' so a score that barely clears
+//                  the lowest published reference point doesn't look identical to one that
+//                  sits mid-range or higher.
+//   'near'       — a small, explicitly-bounded margin below the published 10th-percentile profile
+//   'below'      — further below the published 10th-percentile profile than the 'near' margin
+//
+// Margins are fixed RP amounts, not percentile estimates, chosen only to avoid grouping very
+// different scores under one identical label.
+function posState(rp,cut,g90){
+  const rp90=g90?gradeStringToRP(g90):null;
+  if(rp>=cut){
+    if(rp90!==null&&rp>=rp90) return {state:'above'};
+    if(rp<cut+2) return {state:'at-lower'};
+    return {state:'within'};
+  }
+  if(rp>=cut-2) return {state:'near'};
+  return {state:'below'};
+}
+const POS_STATE_META={
+  above:{label:'Above published range',short:'Above range',color:'#fff',bg:'#15803D',border:'#15803D'},
+  within:{label:'Within published range',short:'Within range',color:'#166534',bg:'#DCFCE7',border:'#86EFAC'},
+  'at-lower':{label:'At the published 10th-percentile reference',short:'At lower reference',color:'#854D0E',bg:'#FEF3C7',border:'#FBBF24'},
+  near:{label:'Near lower published range',short:'Near lower range',color:'#854D0E',bg:'#FEF9C3',border:'#FDE047'},
+  below:{label:'Below published range',short:'Below range',color:'#991B1B',bg:'#FEE2E2',border:'#FCA5A5'},
+};
+function chBadge(ch){
+  const m=POS_STATE_META[ch.state];
+  return `<span class="pill-neutral pill-${ch.state}" style="background:${m.bg};color:${m.color};border-color:${m.border}">${m.short}</span>`;
+}
+
+// Converts an IGP grade string like "AAA/A" (3 H2 grades / 1 GP grade) into a numeric RP70 value.
+// Uses the same official H2P/H1P point tables as the main calculator — not a separate estimate.
+function gradeStringToRP(str){
+  if(!str) return null;
+  const parts=str.split('/');
+  if(parts.length!==2) return null;
+  const h2part=parts[0], gp=parts[1];
+  if(h2part.length!==3) return null;
+  let total=0;
+  for(const ch of h2part){ if(H2P[ch]===undefined) return null; total+=H2P[ch]; }
+  if(H1P[gp]===undefined) return null;
+  total+=H1P[gp];
+  return Math.round(total*100)/100;
+}
+
+function updateMatchBanner(rpEq){
+  const withinCount=DB.filter(c=>rpEq>=c.rp).length;
+  const uniCount=new Set(DB.filter(c=>rpEq>=c.rp).map(c=>c.u)).size;
+  const banner=document.getElementById('matchBanner');
+  if(withinCount===0){
+    banner.textContent='Your entered score is below the published 10th-percentile profile for all tracked programmes right now — the What-If tool below shows how a different result would compare.';
+  } else {
+    banner.textContent=`${withinCount} preliminary academic match${withinCount!==1?'es':''} across ${uniCount} universit${uniCount!==1?'ies':'y'}, based on historical IGP data. This does not confirm eligibility or predict admission.`;
+  }
+}
+
+function reqBadges(c){
+  const badges=[];
+  const noteStr=(c.igpNote||'')+' '+(c.desc||'');
+  if(/interview/i.test(noteStr)) badges.push('<span class="req-badge req-interview">◆ Interview</span>');
+  if(/portfolio/i.test(noteStr)) badges.push('<span class="req-badge req-portfolio">◆ Portfolio</span>');
+  if(c.emp>=99) badges.push('<span class="req-badge req-100">★ 100% employed</span>');
+  return badges.join(' ');
+}
+
+function matchesSearch(c,q){
+  if(!q) return true;
+  const hay=(c.n+' '+c.u+' '+(c.careers||[]).join(' ')+' '+c.desc).toLowerCase();
+  return hay.includes(q.toLowerCase());
+}
+
+function onSearch(){
+  searchQuery=document.getElementById('searchInput').value;
+  document.getElementById('searchClear').classList.toggle('show',searchQuery.length>0);
+  renderResults(mode,mode==='ib'?lastIB:lastRP);
+}
+function clearSearch(){
+  searchQuery='';
+  document.getElementById('searchInput').value='';
+  document.getElementById('searchClear').classList.remove('show');
+  renderResults(mode,mode==='ib'?lastIB:lastRP);
+}
+
+// ═══════════════════════════════
+// J1 SUBJECT PLANNING MODE
+// Uses the same CATS + DB data as the calculator — no separate/invented dataset.
+// ═══════════════════════════════
+const PLAN_FIELDS=[
+  {cat:'comp',label:'Computing & IT',sub:'CS, Data Science, InfoSec…',must:['H2 Mathematics'],rec:['H2 Physics or Further Maths (helps but not required)']},
+  {cat:'eng',label:'Engineering',sub:'Mechanical, Civil, EEE, Aerospace…',must:['H2 Mathematics','H2 Physics'],rec:['H2 Chemistry for Chemical/Materials Eng']},
+  {cat:'med',label:'Medicine & Health',sub:'Medicine, Dentistry, Pharmacy, Nursing…',must:['H2 Biology','H2 Chemistry'],rec:['H2 Mathematics recommended by most schools']},
+  {cat:'biz',label:'Business & Finance',sub:'Business, Accountancy, Economics…',must:[],rec:['H2 Mathematics strongly preferred for Analytics/Econ tracks']},
+  {cat:'law',label:'Law',sub:'LLB, Computing & Law…',must:[],rec:['No hard subject requirement — strong GP/essay subjects help the interview']},
+  {cat:'sci',label:'Science',sub:'Data Science, Chemistry, Physics, Maths…',must:[],rec:['At least one of H2 Maths/Physics/Chemistry/Biology depending on course']},
+  {cat:'arts',label:'Arts & Design',sub:'Architecture, Industrial Design, ADM…',must:[],rec:['Portfolio matters more than subject choice for most Arts courses']},
+  {cat:'soc',label:'Social Sciences & Humanities',sub:'Psychology, Economics, Communication…',must:[],rec:['H2 Maths helps for Economics-heavy tracks']},
+];
+
+function renderPlanFields(){
+  const grid=document.getElementById('planFieldGrid');
+  grid.innerHTML=PLAN_FIELDS.map(f=>{
+    const cat=CATS[f.cat];
+    return `<button class="plan-field-btn" style="border-left:4px solid ${cat.color}" onclick="selectPlanField('${f.cat}',this)">
+      <div class="plan-field-name">${f.label}</div>
+      <div class="plan-field-sub">${f.sub}</div>
+    </button>`;
+  }).join('');
+}
+
+function selectPlanField(catKey,btn){
+  selectedPlanField=catKey;
+  document.querySelectorAll('.plan-field-btn').forEach(b=>b.classList.remove('act'));
+  btn.classList.add('act');
+  const field=PLAN_FIELDS.find(f=>f.cat===catKey);
+  const cat=CATS[catKey];
+  const coursesInField=DB.filter(c=>c.cat===catKey);
+  const uniCount=new Set(coursesInField.map(c=>c.u)).size;
+
+  let html='';
+  if(field.must.length){
+    html+=field.must.map(s=>`<div class="plan-subj-row"><span class="plan-subj-must">Required by most</span><span class="plan-subj-name">${s}</span></div>`).join('');
+  }
+  if(field.rec.length){
+    html+=field.rec.map(s=>`<div class="plan-subj-row"><span class="plan-subj-rec">Helps</span><span class="plan-subj-name">${s}</span></div>`).join('');
+  }
+  if(!field.must.length&&!field.rec.length){
+    html+=`<div class="plan-subj-row"><span class="plan-subj-name">No strict subject requirement — focus on grades in any 3 H2s you're strong at.</span></div>`;
+  }
+  html+=`<div class="plan-course-count">📊 <strong>${coursesInField.length} courses</strong> in ${field.label} tracked across ${uniCount} universit${uniCount!==1?'ies':'y'} — published 10th-percentile references range from RP${Math.min(...coursesInField.map(c=>c.rp))} to RP${Math.max(...coursesInField.map(c=>c.rp))}.</div>`;
+  html+=`<div class="infonote" style="margin-top:.6rem">These are typical requirements, not universal rules — always check each specific course's page. Once you have real grades, switch to "Got my A-Level grades" above to see exact matches.</div>`;
+
+  document.getElementById('planResultTitle').textContent=`${field.label} — what to prioritise`;
+  document.getElementById('planResultBody').innerHTML=html;
+  document.getElementById('planResultCard').style.display='block';
+  document.getElementById('planResultCard').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+
+function toggleRefine(){
+  const panel=document.getElementById('refinePanel');
+  const icon=document.getElementById('refineIcon');
+  const opening=!panel.classList.contains('open');
+  panel.classList.toggle('open',opening);
+  icon.textContent=opening?'▴':'▾';
+}
+
+function toggleCompareMode(){
+  compareMode=!compareMode;
+  const btn=document.getElementById('compareToggleBtn');
+  btn.classList.toggle('act',compareMode);
+  btn.querySelector('.compare-toggle-icon').textContent=compareMode?'✕':'⇄';
+  btn.querySelector('.compare-toggle-label').textContent=compareMode?'Exit compare mode':'Compare courses';
+  btn.querySelector('.compare-toggle-desc').textContent=compareMode?'Tap up to 4 courses below, then tap "Compare" in the bar that appears':'Pick 2–4 courses to see their grades, salaries and rankings side by side';
+  renderResults(mode,mode==='ib'?lastIB:lastRP);
+  updateCmpBar();
+}
+function toggleCompareCard(idx,ev){
+  ev.stopPropagation();
+  if(compareSet.has(idx)) compareSet.delete(idx);
+  else { if(compareSet.size>=4){alert('You can compare up to 4 courses at once.');return;} compareSet.add(idx); }
+  renderResults(mode,mode==='ib'?lastIB:lastRP);
+  updateCmpBar();
+}
+function clearCompare(){
+  compareSet.clear();
+  renderResults(mode,mode==='ib'?lastIB:lastRP);
+  updateCmpBar();
+}
+function updateCmpBar(){
+  const bar=document.getElementById('cmpBar');
+  bar.classList.toggle('show',compareMode&&compareSet.size>0);
+  document.getElementById('cmpCount').textContent=compareSet.size;
+}
+
+function openCompareView(){
+  if(compareSet.size<2){alert('Select at least 2 courses to compare.');return;}
+  const courses=[...compareSet].map(i=>DB[i]);
+  document.getElementById('dCat').textContent='Comparing '+courses.length+' courses';
+  document.getElementById('dCat').style.color='var(--teal)';
+  document.getElementById('dTitle').textContent='Course Comparison';
+  document.getElementById('dUniTag').textContent='Side-by-side view';
+  document.getElementById('dUniTag').style.background='var(--s2)';
+  document.getElementById('dUniTag').style.color='var(--ink2)';
+  document.getElementById('dPills').innerHTML='';
+  document.getElementById('dQsBox').innerHTML='';
+  const rows=[
+    {l:'University',get:c=>c.u},
+    {l:'Field',get:c=>CATS[c.cat].label},
+    {l:'QS Rank',get:c=>c.qs||'—'},
+    {l:'IGP 10th pct',get:c=>c.g10},
+    {l:'IGP 90th pct',get:c=>c.g90||'—'},
+    {l:'Published 10th-pct reference',get:c=>c.rp},
+    {l:'Duration',get:c=>c.dur},
+    {l:'Intake',get:c=>c.in?c.in+' places':'—'},
+    {l:'GES median salary',get:c=>c.sal?'SGD '+c.sal.toLocaleString()+'/mo':'—'},
+    {l:'Employment rate',get:c=>c.emp?c.emp+'%':'—'},
+  ];
+  let html=`<div class="cmp-table-wrap"><table class="cmp-table"><thead><tr><th></th>${courses.map((c,i)=>`<th><div class="cmp-name">${c.n}</div><button class="cmp-remove" onclick="removeFromCompare(${DB.indexOf(c)})" aria-label="Remove ${c.n} from comparison">×</button></th>`).join('')}</tr></thead><tbody>`;
+  rows.forEach(r=>{
+    html+=`<tr><td class="cmp-label">${r.l}</td>${courses.map(c=>`<td>${r.get(c)}</td>`).join('')}</tr>`;
+  });
+  html+='</tbody></table></div>';
+  document.getElementById('dBody').innerHTML=html;
+  document.getElementById('overlay').classList.add('open');
+  document.getElementById('drawer').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function removeFromCompare(idx){
+  compareSet.delete(idx);
+  updateCmpBar();
+  if(compareSet.size<2){ closeDrawer(); }
+  else { openCompareView(); }
+  renderResults(mode,mode==='ib'?lastIB:lastRP);
+}
+
+function sortCourses(a,b,rpEq){
+  if(curSort==='az') return a.n.localeCompare(b.n);
+  if(curSort==='competitive-desc') return b.rp-a.rp; // higher published reference first
+  if(curSort==='competitive-asc') return a.rp-b.rp; // lower published reference first
+  // 'closest' (default): sort by absolute distance between entered score and each course's
+  // published 10th-percentile reference point — closest match first, in either direction.
+  // This is a sorting convenience only; it does not imply likelihood.
+  const da=Math.abs(rpEq-a.rp), db=Math.abs(rpEq-b.rp);
+  return da-db;
+}
+function onSortChange(){
+  curSort=document.getElementById('sortSelect').value;
+  renderResults(mode,mode==='ib'?lastIB:lastRP);
+}
+
+function renderResults(m,score){
+  const isIB=m==='ib';
+  const rpEq=isIB?ibToRP(score):score;
+  let data=DB.filter(c=>activeCats.has(c.cat)&&matchesSearch(c,searchQuery));
+  if(curFilter==='NUS') data=data.filter(c=>c.u==='NUS');
+  else if(curFilter==='NTU') data=data.filter(c=>c.u==='NTU');
+  else if(curFilter==='SMU') data=data.filter(c=>c.u==='SMU');
+  else if(curFilter==='within') data=data.filter(c=>rpEq>=c.rp);
+  const totalMatches=data.length;
+  document.getElementById('searchCount').textContent=searchQuery?`${totalMatches} course${totalMatches!==1?'s':''} match "${searchQuery}"`:'';
+  let html='';
+  ['NUS','NTU','SMU'].forEach(uni=>{
+    const courses=data.filter(c=>c.u===uni).sort((a,b)=>sortCourses(a,b,rpEq));
+    if(!courses.length) return;
+    const states=courses.map(c=>posState(rpEq,c.rp,c.g90).state);
+    const aboveOrWithin=states.filter(s=>s==='above'||s==='within'||s==='at-lower').length;
+    const meta={NUS:{color:'#003D80',bg:'#E6F0FB',wr:'#10 QS 2027'},NTU:{color:'#00234F',bg:'#E6F0FB',wr:'#12 QS 2027'},SMU:{color:'#6B21A8',bg:'#F5E6FB',wr:'#481 QS 2027'}};
+    const m2=meta[uni];
+    html+=`<div class="uniblock"><div class="unihdr">
+      <div class="unilogo" style="background:${m2.bg};color:${m2.color}">${uni}</div>
+      <div><div class="uniname">${uni==='NUS'?'National University of Singapore':uni==='NTU'?'Nanyang Technological University':'Singapore Management University'}</div>
+      <div class="unisub">${m2.wr}</div></div>
+      <div class="unitag">${aboveOrWithin} of ${courses.length} within/above published range</div>
+      </div><div class="cgrid">`;
+    courses.forEach(c=>{
+      const posCh=posState(rpEq,c.rp,c.g90);
+      const cat=CATS[c.cat];
+      const qsHtml=c.qs?`<span class="cqs${c.qsN<=5?' top5':''}">QS Rank: ${c.qs}</span>`:'';
+      const idx=DB.indexOf(c);
+      const isSel=compareSet.has(idx);
+      const prereq=userSubjects.length?checkPrereq(c):null;
+      // Prerequisite status is shown separately AND, if not met, is what the overall status leads with —
+      // per spec, a course must not read as a positive match on academic position alone if a stated
+      // prerequisite isn't met.
+      const prereqHtml=prereq
+        ? (prereq.ok?`<span class="match-good">✓ Prerequisites met</span>`:`<span class="mismatch-warn">⚠ Prerequisites not met</span>`)
+        : `<span class="prereq-unconfirmed">Prerequisites not confirmed</span>`;
+      const badgeHtml=reqBadges(c);
+      const noteForPill=(c.igpNote||'')+' '+(c.desc||'');
+      const needsGate=/interview/i.test(noteForPill)||/portfolio/i.test(noteForPill);
+      html+=`<div class="ccard${compareMode?' cmp-mode':''}${isSel?' selected-cmp':''}" onclick="${compareMode?`toggleCompareCard(${idx},event)`:`openDrawer(${idx})`}">
+        <div class="ccard-check${isSel?' checked':''}">${isSel?'✓':''}</div>
+        <div class="ccat-dot" style="background:${cat.color};border-radius:3px"></div>
+        <div class="ccard-mid">
+          <div class="cname">${c.n}</div>
+          <div class="cmeta">
+            <span class="cigp">Published IGP ${c.g10} – ${c.g90||'AAA/A'}</span>
+            ${qsHtml}
+            ${prereqHtml}
+            ${badgeHtml}
+            ${c.in?`<span class="cnote">${c.in} places</span>`:''}
+          </div>
+        </div>
+        <div class="ccard-verdict">
+          ${chBadge(posCh)}
+          ${needsGate?'<span class="pill-gate-note">+ interview</span>':''}
+        </div>
+        <span class="chevron">›</span>
+      </div>`;
+    });
+    html+='</div></div>';
+  });
+  if(!html) html='<div style="text-align:center;padding:2rem;color:var(--ink3);font-size:13px">No courses match. Try a different search term or deselecting category filters.</div>';
+  document.getElementById('uniResults').innerHTML=html;
+}
+
+// Renders a small inline SVG line chart of a university's overall QS World Ranking history.
+// Lower rank number = better, so the y-axis is inverted (best rank at top).
+function renderQSTrendChart(uni){
+  const data=QS_TREND[uni];
+  if(!data) return '';
+  const w=280,h=105,padL=28,padR=10,padT=18,padB=20;
+  const ranks=data.map(d=>d.r);
+  const minR=Math.min(...ranks), maxR=Math.max(...ranks);
+  const rRange=Math.max(1,maxR-minR);
+  const xStep=(w-padL-padR)/(data.length-1);
+  const yFor=r=>padT+((r-minR)/rRange)*(h-padT-padB);
+  const points=data.map((d,i)=>({x:padL+i*xStep,y:yFor(d.r)}));
+  const pathD=points.map((p,i)=>(i===0?'M':'L')+p.x.toFixed(1)+','+p.y.toFixed(1)).join(' ');
+  const dots=points.map((p,i)=>`<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="3" fill="var(--teal)"/>`).join('');
+  // Rank number shown directly above each point (offset up if the point sits near the top edge)
+  const rankLabels=data.map((d,i)=>{
+    const p=points[i];
+    const yPos=p.y<18?p.y+16:p.y-8;
+    return `<text x="${p.x.toFixed(1)}" y="${yPos.toFixed(1)}" font-size="9" font-weight="700" fill="var(--ink)" text-anchor="middle" font-family="JetBrains Mono, monospace">#${d.r}</text>`;
+  }).join('');
+  const yearLabels=data.map((d,i)=>`<text x="${points[i].x.toFixed(1)}" y="${h-4}" font-size="8" fill="var(--ink3)" text-anchor="middle" font-family="JetBrains Mono, monospace">${String(d.y).slice(2)}</text>`).join('');
+  const latest=data[data.length-1];
+  const first=data[0];
+  const delta=first.r-latest.r; // positive = improved (rank number went down)
+  const deltaText=delta>0?`Improved ${delta} places since ${first.y}`:delta<0?`Down ${Math.abs(delta)} places since ${first.y}`:`Unchanged since ${first.y}`;
+  const deltaColor=delta>0?'var(--green)':delta<0?'var(--red)':'var(--ink3)';
+  return `<div class="qs-trend-wrap">
+    <div class="qs-trend-head">
+      <span class="qs-trend-title">${uni} overall QS World Ranking, ${first.y}–${latest.y}</span>
+      <span class="qs-trend-delta" style="color:${deltaColor}">${deltaText}</span>
+    </div>
+    <div class="qs-trend-current">Current: <strong>#${latest.r}</strong> (${latest.y}) · Started at <strong>#${first.r}</strong> (${first.y})</div>
+    <svg viewBox="0 0 ${w} ${h}" class="qs-trend-svg">
+      <path d="${pathD}" fill="none" stroke="var(--teal)" stroke-width="2"/>
+      ${dots}
+      ${rankLabels}
+      ${yearLabels}
+    </svg>
+    <div class="qs-trend-note">University-level overall QS rank (not course-specific) — verified against official NUS/NTU press releases and QS World University Rankings archives. Lower number = better rank.</div>
+  </div>`;
+}
+
+function openDrawer(idx){
+  const c=DB[idx];
+  const cat=CATS[c.cat];
+  document.getElementById('dCat').textContent=cat.label;
+  document.getElementById('dCat').style.color=cat.color;
+  document.getElementById('dTitle').textContent=c.n;
+  document.getElementById('dUniTag').textContent=c.u+' · '+c.dur;
+  document.getElementById('dUniTag').style.background=cat.bg;
+  document.getElementById('dUniTag').style.color=cat.color;
+  const pills=[c.award,c.in?c.in+' places':null].filter(Boolean);
+  document.getElementById('dPills').innerHTML=pills.map(p=>`<span class="dpill">${p}</span>`).join('')+' '+reqBadges(c);
+  document.getElementById('dQsBox').innerHTML=c.qs?`<div class="dqs-l">QS Rank</div><div class="dqs-v">${c.qs}</div><div class="dqs-s">World University Rankings by Subject 2026</div>`:'';
+
+  // Academic reference position — compares the entered score against this course's published
+  // 10th and 90th percentile IGP reference points. This is a historical comparison only.
+  // It does NOT estimate a percentile, does NOT interpolate, and does NOT predict admission.
+  let body='';
+  const curScore=mode==='ib'?lastIB:lastRP;
+  if(curScore!==null){
+    const rpEq=mode==='ib'?ibToRP(curScore):curScore;
+    const diff=Math.round((rpEq-c.rp)*100)/100;
+    const posCh=posState(rpEq,c.rp,c.g90);
+    const posMeta=POS_STATE_META[posCh.state];
+    body+=`<div class="fit-banner" style="background:${posMeta.bg};border-color:${posMeta.border}">
+      <div class="fit-left">
+        <div class="fit-status" style="color:${posMeta.color==='#fff'?'#15803D':posMeta.color}">${posMeta.label}</div>
+        <div class="fit-sub">Your entered score: ${rpEq.toFixed(2)} RP · Published 10th-percentile reference: ${c.rp} RP (${diff>=0?'+'+diff.toFixed(2):diff.toFixed(2)})</div>
+      </div>
+    </div>
+    <div class="disclaimer-inline">This compares your entered score with two historical reference points NUS/NTU/SMU publish for the previous intake. It does not estimate a percentile and does not predict admission.</div>`;
+
+    const rp90=gradeStringToRP(c.g90);
+    if(rp90!==null&&rp90>c.rp){
+      const lo=c.rp, hi=rp90;
+      const range=hi-lo;
+      const posPct=Math.max(0,Math.min(100,((rpEq-lo)/range)*100));
+      body+=`<div class="course-pct-wrap">
+        <div class="course-pct-top"><span class="course-pct-lbl">Your score against two published reference points</span></div>
+        <div class="course-pct-track">
+          <div class="course-pct-marker" style="left:${posPct}%"></div>
+        </div>
+        <div class="course-pct-ends">
+          <span>Published 10th-pct profile (RP ${lo}) — ${c.g10}</span>
+          <span>Published 90th-pct profile (RP ${hi}) — ${c.g90}</span>
+        </div>
+        <div class="course-pct-note">The 10th-percentile profile is not the lowest score admitted — roughly 10% of admitted students in the previous intake had results below it. This marker shows where your entered score sits between the two published reference points only; it is not an estimated percentile and does not represent the full distribution of applicants, which ${c.u} does not publish.</div>
+      </div>`;
+    }
+  }
+
+  body+=`
+    <div class="dsec">
+      <div class="dstitle">About this programme</div>
+      <p>${c.desc}</p>
+    </div>`;
+
+  const qsTrendHtml=renderQSTrendChart(c.u);
+  if(qsTrendHtml){
+    body+=`<div class="dsec">
+      <div class="dstitle">University ranking trend</div>
+      ${qsTrendHtml}
+    </div>`;
+  }
+
+  const noteStr2=(c.igpNote||'')+' '+(c.desc||'');
+  if(/interview/i.test(noteStr2)||/portfolio/i.test(noteStr2)){
+    const isInt=/interview/i.test(noteStr2);
+    const isPort=/portfolio/i.test(noteStr2);
+    body+=`<div class="dsec">
+      <div class="dstitle">Beyond grades: selection process</div>
+      <p>${isInt?'This programme <strong>requires an interview</strong> as part of admissions. Interviewers typically assess communication, motivation for the field, and relevant knowledge or experience beyond the syllabus. ':''}${isPort?'A <strong>portfolio submission</strong> is required, showcasing prior creative or design work. Strong portfolios typically show a range of media, a clear personal style, and evidence of process — not just finished pieces. ':''}Being within the published IGP range does not guarantee admission. Some applicants below the published 10th-percentile profile may also be admitted through holistic assessment or other considerations, and co-curricular record, personal statements, and interview/portfolio performance all factor into the final decision.</p>
+    </div>`;
+  }
+  body+=`
+    <div class="dsec">
+      <div class="dstitle">AY2025/26 Indicative Grade Profile <span class="verified-tag">✓ Verified 9 Jul 2026</span></div>
+      <div class="igp-band">
+        <div class="igp-box"><div class="il">10th percentile (bottom 10%)</div><div class="iv">${c.g10}</div><div class="is">Grade to be at or above</div></div>
+        <div class="igp-box"><div class="il">90th percentile (top 10%)</div><div class="iv">${c.g90||'—'}</div><div class="is">Grades of top 10% admitted</div></div>
+      </div>
+      ${c.igpNote?`<div class="infonote" style="margin-top:.6rem">${c.igpNote}</div>`:''}
+      ${(()=>{ if(!userSubjects.length) return ''; const pr=checkPrereq(c); if(!pr) return ''; return `<div class="prereq-banner ${pr.ok?'ok':'warn'}">${pr.ok?'✓':'⚠️'} ${pr.msg}</div>`; })()}
+    </div>`;
+  const stats=[];
+  if(c.sal) stats.push(`<div class="statbox"><div class="sl">GES 2025 median salary</div><div class="sv">SGD ${c.sal.toLocaleString()}/mo</div></div>`);
+  if(c.emp) stats.push(`<div class="statbox"><div class="sl">Employment rate</div><div class="sv">${c.emp}%</div></div>`);
+  if(stats.length) body+=`<div class="dsec"><div class="dstitle">Graduate outcomes (GES 2025)</div><div class="stat-row">${stats.join('')}</div></div>`;
+  if(c.employerTypes&&c.employerTypes.length){
+    body+=`<div class="dsec"><div class="dstitle">Typical employer sectors</div>
+      <p style="font-size:11.5px;color:var(--ink3);margin-bottom:.5rem">General sector categories, not specific companies — no per-employer hiring data is published for individual programmes.</p>
+      <div class="employer-list">${
+      c.employerTypes.map(t=>`<div class="employer-item">${t}</div>`).join('')
+    }</div></div>`;
+  }
+  if(c.careers&&c.careers.length){
+    body+=`<div class="dsec"><div class="dstitle">Career pathways</div><div class="careers-list">${
+      c.careers.map(x=>`<div class="career-i">${x}</div>`).join('')
+    }</div></div>`;
+  }
+
+  // Extracurriculars guidance — general per-university, NOT per-course. No university publishes
+  // a course-specific "these activities boost this course" rubric, so we don't invent one.
+  const abaInfo=UNI_ABA[c.u];
+  if(abaInfo){
+    body+=`<div class="dsec">
+      <div class="dstitle">Beyond grades: what ${c.u} says it looks for</div>
+      <p>${abaInfo.desc}</p>
+      <div class="infonote" style="margin-top:.6rem"><strong>This doesn't guarantee entry — it can boost your profile</strong>, particularly if your entered score is near the published reference range for this course. It's the same general process for every ${c.u} programme, not something specific to this course, since ${c.u} doesn't publish course-by-course extracurricular requirements.</div>
+    </div>`;
+  }
+
+  // Similar courses at other universities — helps comparison instead of dead-ending
+  const similar=DB.filter(o=>o.cat===c.cat&&o.u!==c.u&&o.n!==c.n).sort((a,b)=>Math.abs(a.rp-c.rp)-Math.abs(b.rp-c.rp)).slice(0,3);
+  if(similar.length){
+    body+=`<div class="dsec"><div class="dstitle">Also consider</div><div class="similar-list">${
+      similar.map(o=>`<div class="similar-item" onclick="openDrawer(${DB.indexOf(o)})"><span class="similar-uni">${o.u}</span><span class="similar-name">${o.n}</span><span class="similar-rp">RP ${o.rp}</span></div>`).join('')
+    }</div></div>`;
+  }
+
+  // Official verification link
+  const officialUrls={NUS:'https://www.nus.edu.sg/oam/admissions/indicative-grade-profile',NTU:'https://www.ntu.edu.sg/admissions/undergraduate/indicative-grade-profile',SMU:'https://admissions.smu.edu.sg/admissions-requirements/indicative-grade-profile'};
+  body+=`<a href="${officialUrls[c.u]}" target="_blank" class="official-link">Verify on ${c.u}'s official admissions page ↗</a>`;
+  body+=`<button class="report-error-link" onclick="reportError('${c.u.replace(/'/g,"\\'")}','${c.n.replace(/'/g,"\\'")}')">⚑ Something look wrong with this course's data?</button>`;
+  body+=`<a href="https://docs.google.com/forms/d/e/1FAIpQLSeHTn3m7wVBDG9e0SWiDRmaiWEOv7RiP51r0hS8M885VCdwfw/viewform?usp=preview" target="_blank" class="feedback-link">💬 FEEDBACK — share your thoughts on this site</a>`;
+
+  document.getElementById('dBody').innerHTML=body;
+  document.getElementById('overlay').classList.add('open');
+  document.getElementById('drawer').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function reportError(uni,course){
+  const subject=encodeURIComponent(`Data correction: ${uni} — ${course}`);
+  const body=encodeURIComponent(`Course: ${course}\nUniversity: ${uni}\n\nWhat looks wrong: \n\n(Screenshot or link to official source appreciated)`);
+  window.location.href=`mailto:siddharth.rai.learning02@gmail.com?subject=${subject}&body=${body}`;
+}
+function closeDrawer(){
+  document.getElementById('overlay').classList.remove('open');
+  document.getElementById('drawer').classList.remove('open');
+  document.body.style.overflow='';
+}
+function togBk(){
+  const a=document.getElementById('bkArea');
+  const h=a.style.display==='none'||!a.style.display;
+  a.style.display=h?'block':'none';
+  document.getElementById('bkTog').textContent=h?'Hide breakdown':'Show calculation breakdown';
+}
+
+function toggleFaq(btn){
+  const item=btn.parentElement;
+  const answer=item.querySelector('.faq-a');
+  const icon=item.querySelector('.faq-icon');
+  const isOpen=answer.classList.contains('open');
+  document.querySelectorAll('.faq-a.open').forEach(a=>a.classList.remove('open'));
+  document.querySelectorAll('.faq-icon.open').forEach(i=>i.classList.remove('open'));
+  if(!isOpen){ answer.classList.add('open'); icon.classList.add('open'); }
+}
+
+function populateOptionalDropdowns(){
+  const h1Sel=document.getElementById('h1Subject');
+  h1Sel.innerHTML='<option value="">Choose subject…</option>'+H1_CONTRASTING_SUBJECTS.map(s=>`<option>${s}</option>`).join('');
+  const mtlSel=document.getElementById('mtlSubject');
+  mtlSel.innerHTML='<option value="">Choose MTL…</option>'+MTL_SUBJECTS.map(s=>`<option>${s}</option>`).join('');
+  const h3Sel=document.getElementById('h3Subject');
+  h3Sel.innerHTML='<option value="">Not taken</option>'+H3_SUBJECTS.map(s=>`<option>${s}</option>`).join('');
+}
+
+addH2('Mathematics','');
+addH2('Economics','');
+addH2('Chemistry','');
+renderIBG(hlS,'hlGrid');
+renderIBG(slS,'slGrid');
+populateOptionalDropdowns();
+document.addEventListener('keydown',e=>{if(e.key==='Escape') closeDrawer();});
+
+// Sticky RP bar on scroll
+window.addEventListener('scroll',()=>{
+  const results=document.getElementById('results');
+  const sticky=document.getElementById('stickyRp');
+  if(results.style.display==='block'){
+    const rect=results.getBoundingClientRect();
+    sticky.classList.toggle('show',rect.top<-80);
+  } else {
+    sticky.classList.remove('show');
+  }
+});
+
+// Mobile sticky CTA — show once user scrolls past hero, hide once they reach the form or results
+window.addEventListener('scroll',()=>{
+  const cta=document.getElementById('mobileStickyCta');
+  const alForm=document.getElementById('alMode');
+  const results=document.getElementById('results');
+  const heroRect=document.querySelector('.hero').getBoundingClientRect();
+  const formRect=alForm.getBoundingClientRect();
+  const pastHero=heroRect.bottom<0;
+  const formVisible=formRect.top<window.innerHeight&&formRect.bottom>0;
+  const resultsShown=results.style.display==='block';
+  cta.classList.toggle('show',pastHero&&!formVisible&&!resultsShown&&window.innerWidth<=600);
+});
+
+// ═══════════════════════════════
+// WHAT-IF GRADE SLIDER
+// ═══════════════════════════════
+let whatifSubs=[]; // {name, level:'H2'|'H1'|'HL'|'SL', gradeIdx, baseGradeIdx}
+const AL_GRADE_ORDER=['U','E','D','C','B','A']; // index 0..5, higher = better
+const IB_GRADE_ORDER=[1,2,3,4,5,6,7]; // index 0..6
+
+function toggleWhatIf(){
+  const panel=document.getElementById('whatifPanel');
+  const icon=document.getElementById('whatifIcon');
+  const opening=!panel.classList.contains('open');
+  panel.classList.toggle('open',opening);
+  icon.classList.toggle('open',opening);
+  if(opening) buildWhatIf();
+}
+
+function buildWhatIf(){
+  whatifSubs=[];
+  if(mode==='al'){
+    const vH2=h2S.filter(s=>s.g&&s.n.trim());
+    vH2.forEach(s=>whatifSubs.push({name:s.n+' (H2)',level:'H2',idx:AL_GRADE_ORDER.indexOf(s.g),base:AL_GRADE_ORDER.indexOf(s.g)}));
+    const gp=document.getElementById('gpGrade').value;
+    if(gp) whatifSubs.push({name:'General Paper (H1)',level:'H1GP',idx:AL_GRADE_ORDER.indexOf(gp),base:AL_GRADE_ORDER.indexOf(gp)});
+    const h1v=document.getElementById('h1Grade').value;
+    if(h1v) whatifSubs.push({name:'H1 contrasting',level:'H1',idx:AL_GRADE_ORDER.indexOf(h1v),base:AL_GRADE_ORDER.indexOf(h1v)});
+  } else {
+    hlS.filter(s=>s.g).forEach(s=>whatifSubs.push({name:(s.n||'HL subject')+' (HL)',level:'HL',idx:parseInt(s.g)-1,base:parseInt(s.g)-1}));
+    slS.filter(s=>s.g).forEach(s=>whatifSubs.push({name:(s.n||'SL subject')+' (SL)',level:'SL',idx:parseInt(s.g)-1,base:parseInt(s.g)-1}));
+  }
+  renderWhatIfSliders();
+  computeWhatIf();
+}
+
+function renderWhatIfSliders(){
+  const el=document.getElementById('whatifSliders');
+  el.innerHTML=whatifSubs.map((s,i)=>{
+    const isAL=mode==='al';
+    const gradeLabel=isAL?AL_GRADE_ORDER[s.idx]:IB_GRADE_ORDER[s.idx];
+    const max=isAL?5:6;
+    return `<div class="whatif-row">
+      <div>
+        <div class="whatif-label"><span>${s.name}</span><b>${gradeLabel}</b></div>
+        <input type="range" class="whatif-slider" min="0" max="${max}" value="${s.idx}" oninput="updateWhatIfSlider(${i},this.value)">
+      </div>
+      <div class="whatif-grade-tag">${gradeLabel}</div>
+    </div>`;
+  }).join('');
+}
+
+function updateWhatIfSlider(i,val){
+  whatifSubs[i].idx=parseInt(val);
+  renderWhatIfSliders();
+  computeWhatIf();
+}
+
+function computeWhatIf(){
+  let projected,original;
+  if(mode==='al'){
+    const h2subs=whatifSubs.filter(s=>s.level==='H2').map(s=>({g:AL_GRADE_ORDER[s.idx]}));
+    const gpSub=whatifSubs.find(s=>s.level==='H1GP');
+    const h1Sub=whatifSubs.find(s=>s.level==='H1');
+    if(h2subs.length<3||!gpSub){ document.getElementById('whatifNum').textContent='—'; return; }
+    const sh2=[...h2subs].sort((a,b)=>H2P[b.g]-H2P[a.g]);
+    const top3=sh2.slice(0,3);
+    const gpp=H1P[AL_GRADE_ORDER[gpSub.idx]];
+    const h2r=top3.reduce((s,x)=>s+H2P[x.g],0);
+    let best=h2r+gpp;
+    if(h1Sub){
+      const h1p=H1P[AL_GRADE_ORDER[h1Sub.idx]];
+      const r=(h2r+gpp+h1p)/80*70;
+      if(r>best) best=r;
+    }
+    projected=Math.round(best*100)/100;
+    original=lastRP;
+  } else {
+    const hl=whatifSubs.filter(s=>s.level==='HL');
+    const sl=whatifSubs.filter(s=>s.level==='SL');
+    if(hl.length<3||sl.length<3){ document.getElementById('whatifNum').textContent='—'; return; }
+    const sp=hl.reduce((t,s)=>t+IB_GRADE_ORDER[s.idx],0)+sl.reduce((t,s)=>t+IB_GRADE_ORDER[s.idx],0);
+    const tok=document.getElementById('tokGrade').value,ee=document.getElementById('eeGrade').value;
+    const b=tokBonus(tok,ee)??0;
+    projected=sp+b;
+    original=lastIB;
+  }
+  document.getElementById('whatifNum').textContent=mode==='al'?projected.toFixed(2):projected;
+  const delta=Math.round((projected-original)*100)/100;
+  const deltaEl=document.getElementById('whatifDelta');
+  if(delta>0){deltaEl.textContent='+'+delta.toFixed(2);deltaEl.className='whatif-result-delta whatif-delta-up';}
+  else if(delta<0){deltaEl.textContent=delta.toFixed(2);deltaEl.className='whatif-result-delta whatif-delta-down';}
+  else{deltaEl.textContent='±0.00';deltaEl.className='whatif-result-delta whatif-delta-same';}
+}
+
+function resetWhatIf(){
+  whatifSubs.forEach(s=>s.idx=s.base);
+  renderWhatIfSliders();
+  computeWhatIf();
+}
+
+</script>
+</body>
+</html>
